@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T11:03:23.944Z",
+  "generatedAt": "2026-11-28T18:53:14.224Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -87,8 +87,8 @@
       "image": "assets/projects/n-launcher.jpg",
       "version": "v0.0.21",
       "updatedAt": "2026-11-28",
-      "stars": 26,
-      "downloads": 1132,
+      "stars": 29,
+      "downloads": 1319,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -148,7 +148,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 33,
-      "downloads": 549,
+      "downloads": 568,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -200,7 +200,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 156,
+      "downloads": 160,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -252,7 +252,7 @@
       "version": "v1.4.1",
       "updatedAt": "2026-11-19",
       "stars": 10,
-      "downloads": 139,
+      "downloads": 140,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -306,7 +306,7 @@
       "version": "v1.4.0-switch2",
       "updatedAt": "2026-11-18",
       "stars": 1,
-      "downloads": 34,
+      "downloads": 35,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -362,7 +362,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 19,
-      "downloads": 175,
+      "downloads": 182,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -422,7 +422,7 @@
       "version": "v2.0.1-port.13-switch2",
       "updatedAt": "2026-11-18",
       "stars": 0,
-      "downloads": 13,
+      "downloads": 14,
       "badge": {
         "pt": "Port Nativo",
         "en": "Native Port"
@@ -484,7 +484,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 71,
+      "downloads": 73,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -542,7 +542,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 74,
+      "downloads": 76,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -600,7 +600,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 91,
+      "downloads": 93,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -658,7 +658,7 @@
       "version": "v1.0.31pre1-switch2",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 106,
+      "downloads": 107,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -774,7 +774,7 @@
       "version": "v1.2.8",
       "updatedAt": "2026-11-15",
       "stars": 7,
-      "downloads": 632,
+      "downloads": 633,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -852,7 +852,7 @@
       "version": "v0.2.18",
       "updatedAt": "2026-11-15",
       "stars": 5,
-      "downloads": 274,
+      "downloads": 275,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -930,7 +930,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-15",
       "stars": 0,
-      "downloads": 117,
+      "downloads": 119,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1008,7 +1008,7 @@
       "version": "v1.0.18",
       "updatedAt": "2026-11-15",
       "stars": 4,
-      "downloads": 516,
+      "downloads": 517,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
