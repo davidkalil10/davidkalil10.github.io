@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T22:46:32.489Z",
+  "generatedAt": "2026-11-30T03:50:52.006Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -85,10 +85,10 @@
         "Switch 2"
       ],
       "image": "assets/projects/n-launcher.jpg",
-      "version": "v0.0.23",
+      "version": "v0.0.24",
       "updatedAt": "2026-11-29",
-      "stars": 32,
-      "downloads": 1885,
+      "stars": 34,
+      "downloads": 2065,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -110,28 +110,28 @@
       "primaryAction": {
         "type": "download",
         "label": {
-          "pt": "Baixar N-Launcher-v0.0.23-Switch2.zip",
-          "en": "Download N-Launcher-v0.0.23-Switch2.zip"
+          "pt": "Baixar N-Launcher-v0.0.24-Switch2.zip",
+          "en": "Download N-Launcher-v0.0.24-Switch2.zip"
         },
-        "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.23/N-Launcher-v0.0.23-Switch2.zip"
+        "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.24/N-Launcher-v0.0.24-Switch2.zip"
       },
       "assets": [
         {
-          "name": "N-Launcher-v0.0.23-Switch2.zip",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.23/N-Launcher-v0.0.23-Switch2.zip"
+          "name": "N-Launcher-v0.0.24-Switch2.zip",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.24/N-Launcher-v0.0.24-Switch2.zip"
         },
         {
           "name": "n-launcher.nro",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.23/n-launcher.nro"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.24/n-launcher.nro"
         },
         {
           "name": "update.ini",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.23/update.ini"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.24/update.ini"
         }
       ],
-      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.23",
+      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.24",
       "sourceUrl": "https://github.com/davidkalil10/n-launcher",
-      "releaseNotes": "N Launcher 0.0.23 introduces **experimental Switch 1 `.nsp` / `.xci` support** directly on the Nintendo Switch 2 via **kaiHEN 20261128.1+ LayeredFS**:\n\n- **Switch 1 NSP / XCI library & extraction (Experimental):** detects single-file and split (`00`/`01`/`02`…) `.nsp` and `.xci` backups alongside Switch 2 NUPs with blue `SW1 · NSP` / `SW1 · XCI` badges, titles and cover icons. Extracts ExeFS (with `.stub` files) and RomFS (`romfs.bin` on exFAT or `< 4 GiB`, with hardware ARMv8 AES-CTR acceleration and live `% · MB` progress) directly on the console using `/switch/prod.keys`.\n- **Per-game LayeredFS Donor Picker:** press **Y → Donor (LayeredFS)** on any Switch 1 title to pick a specific Switch 1 donor host (or use **Automatic**). Exploit entrypoints (`SmileBASIC 4`, `Seedsow Lullaby`), `Pokémon HOME` and incompatible Switch 2 Editions are automatically protected.\n- **Confirmed working Swit…"
+      "releaseNotes": "N Launcher 0.0.24 expands experimental **Switch 1 LayeredFS** support with `.nsz` decompression, automatic BKTR update patching, extracted library scanning, optional original-file deletion, and automatic donor requirement diagnostics:\n\n- **Switch 1 `.nsz` support:** detects `.nsz` backups (`SW1 · NSZ`) and stream-decompresses both `NCZBLOCK` (per-block Zstd/raw) and solid Zstd `.ncz` programs directly on-console using the bundled Zstandard decoder.\n- **Automatic Switch 1 Update pairing & BKTR patching (`+UPD`):** automatically pairs Switch 1 updates (`.nsp` single/split `00`/`01`…, `.nsz`, or embedded `.xci` updates) with their base title, hides standalone update/DLC cards from the main grid, and applies ExeFS + BKTR RomFS patches (including ExeFS-only updates). Inside **Y → Options**, you can also manually choose an update, disable updates (`[OFF]`), or inspect the currently extracted v…"
     },
     {
       "id": "eden-nx2",
@@ -148,7 +148,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 33,
-      "downloads": 612,
+      "downloads": 619,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -200,7 +200,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 183,
+      "downloads": 184,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -362,7 +362,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 20,
-      "downloads": 208,
+      "downloads": 210,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -484,7 +484,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 91,
+      "downloads": 92,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -542,7 +542,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 92,
+      "downloads": 94,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -658,7 +658,7 @@
       "version": "v1.0.31pre1-switch2",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 130,
+      "downloads": 131,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -774,7 +774,7 @@
       "version": "v1.2.8",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 665,
+      "downloads": 669,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -851,8 +851,8 @@
       "image": "assets/projects/heroes-lore-2.png",
       "version": "v0.2.18",
       "updatedAt": "2026-11-15",
-      "stars": 6,
-      "downloads": 276,
+      "stars": 7,
+      "downloads": 278,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -930,7 +930,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-15",
       "stars": 1,
-      "downloads": 121,
+      "downloads": 124,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1008,7 +1008,7 @@
       "version": "v1.0.18",
       "updatedAt": "2026-11-15",
       "stars": 5,
-      "downloads": 539,
+      "downloads": 543,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1084,7 +1084,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 5,
-      "downloads": 127,
+      "downloads": 128,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
