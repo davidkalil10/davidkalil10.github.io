@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:42:23.825Z",
+  "generatedAt": "2026-12-01T05:06:08.502Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -85,10 +85,10 @@
         "Switch 2"
       ],
       "image": "assets/projects/n-launcher.jpg",
-      "version": "v0.0.24",
-      "updatedAt": "2026-11-29",
-      "stars": 34,
-      "downloads": 2380,
+      "version": "v0.0.25",
+      "updatedAt": "2026-11-30",
+      "stars": 36,
+      "downloads": 2839,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -110,28 +110,28 @@
       "primaryAction": {
         "type": "download",
         "label": {
-          "pt": "Baixar N-Launcher-v0.0.24-Switch2.zip",
-          "en": "Download N-Launcher-v0.0.24-Switch2.zip"
+          "pt": "Baixar N-Launcher-v0.0.25-Switch2.zip",
+          "en": "Download N-Launcher-v0.0.25-Switch2.zip"
         },
-        "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.24/N-Launcher-v0.0.24-Switch2.zip"
+        "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.25/N-Launcher-v0.0.25-Switch2.zip"
       },
       "assets": [
         {
-          "name": "N-Launcher-v0.0.24-Switch2.zip",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.24/N-Launcher-v0.0.24-Switch2.zip"
+          "name": "N-Launcher-v0.0.25-Switch2.zip",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.25/N-Launcher-v0.0.25-Switch2.zip"
         },
         {
           "name": "n-launcher.nro",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.24/n-launcher.nro"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.25/n-launcher.nro"
         },
         {
           "name": "update.ini",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.24/update.ini"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.25/update.ini"
         }
       ],
-      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.24",
+      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.25",
       "sourceUrl": "https://github.com/davidkalil10/n-launcher",
-      "releaseNotes": "N Launcher 0.0.24 expands experimental **Switch 1 LayeredFS** support with `.nsz` decompression, automatic BKTR update patching, extracted library scanning, optional original-file deletion, and automatic donor requirement diagnostics:\n\n- **Switch 1 `.nsz` support:** detects `.nsz` backups (`SW1 · NSZ`) and stream-decompresses both `NCZBLOCK` (per-block Zstd/raw) and solid Zstd `.ncz` programs directly on-console using the bundled Zstandard decoder.\n- **Automatic Switch 1 Update pairing & BKTR patching (`+UPD`):** automatically pairs Switch 1 updates (`.nsp` single/split `00`/`01`…, `.nsz`, or embedded `.xci` updates) with their base title, hides standalone update/DLC cards from the main grid, and applies ExeFS + BKTR RomFS patches (including ExeFS-only updates). Inside **Y → Options**, you can also manually choose an update, disable updates (`[OFF]`), or inspect the currently extracted v…"
+      "releaseNotes": "N Launcher 0.0.25 upgrades the experimental **Switch 1 LayeredFS** backend to `nx2-flow v0.3.2` (`fsp-ldr` donor inspection) for **official kaiHEN 20261128.1+** and adds flexible on-console game file management:\n\n- **Upgraded LayeredFS backend (`nx2-flow v0.3.2`):** reads installed donors' real `main.npdm` via `fsp-ldr` (cached in `sdmc:/nx2/.npdm/`) to inspect `32-bit` / `64-bit`, `SystemResourceSize`, and ACI services while continuing to work cleanly with **official stock kaiHEN 20261128.1+** (no custom fork required).\n- **Smarter automatic donor selection:** for games requiring `SystemResourceSize > 0` (such as `16 MB` titles like *Pokémon Scarlet*), Automatic Mode now prioritizes donors whose `main.npdm` was confirmed to meet the requirement (e.g., an inserted `16 MB` cartridge) ahead of unreadable titles or larger-save `0 MB` titles.\n- **Accurate donor filtering for 32-bit & legacy…"
     },
     {
       "id": "eden-nx2",
@@ -147,8 +147,8 @@
       "image": "assets/projects/eden-nx2.png",
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
-      "stars": 33,
-      "downloads": 634,
+      "stars": 34,
+      "downloads": 672,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -200,7 +200,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 185,
+      "downloads": 189,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -252,7 +252,7 @@
       "version": "v1.4.1",
       "updatedAt": "2026-11-19",
       "stars": 10,
-      "downloads": 158,
+      "downloads": 160,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -362,7 +362,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 20,
-      "downloads": 211,
+      "downloads": 216,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -484,7 +484,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 93,
+      "downloads": 94,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -542,7 +542,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 97,
+      "downloads": 102,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -600,7 +600,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 113,
+      "downloads": 115,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -658,7 +658,7 @@
       "version": "v1.0.31pre1-switch2",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 131,
+      "downloads": 132,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -716,7 +716,7 @@
       "version": "v0.1.11",
       "updatedAt": "2026-11-28",
       "stars": 6,
-      "downloads": 89,
+      "downloads": 94,
       "badge": {
         "pt": "Ferramenta",
         "en": "Tool"
@@ -774,7 +774,7 @@
       "version": "v1.2.8",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 675,
+      "downloads": 693,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -852,7 +852,7 @@
       "version": "v0.2.18",
       "updatedAt": "2026-11-15",
       "stars": 7,
-      "downloads": 278,
+      "downloads": 308,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -930,7 +930,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-15",
       "stars": 1,
-      "downloads": 124,
+      "downloads": 133,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1008,7 +1008,7 @@
       "version": "v1.0.18",
       "updatedAt": "2026-11-15",
       "stars": 5,
-      "downloads": 553,
+      "downloads": 571,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1084,7 +1084,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 5,
-      "downloads": 130,
+      "downloads": 136,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
