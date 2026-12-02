@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:45:38.355Z",
+  "generatedAt": "2026-12-02T19:00:21.236Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -85,10 +85,10 @@
         "Switch 2"
       ],
       "image": "assets/projects/n-launcher.jpg",
-      "version": "v0.0.28",
-      "updatedAt": "2026-12-01",
-      "stars": 37,
-      "downloads": 3200,
+      "version": "beta-latest",
+      "updatedAt": "2026-12-02",
+      "stars": 38,
+      "downloads": 3557,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -110,28 +110,24 @@
       "primaryAction": {
         "type": "download",
         "label": {
-          "pt": "Baixar N-Launcher-v0.0.28-Switch2.zip",
-          "en": "Download N-Launcher-v0.0.28-Switch2.zip"
+          "pt": "Baixar n-launcher.nro",
+          "en": "Download n-launcher.nro"
         },
-        "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.28/N-Launcher-v0.0.28-Switch2.zip"
+        "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/n-launcher.nro"
       },
       "assets": [
         {
-          "name": "N-Launcher-v0.0.28-Switch2.zip",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.28/N-Launcher-v0.0.28-Switch2.zip"
-        },
-        {
           "name": "n-launcher.nro",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.28/n-launcher.nro"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/n-launcher.nro"
         },
         {
           "name": "update.ini",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.28/update.ini"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/update.ini"
         }
       ],
-      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.28",
+      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/beta-latest",
       "sourceUrl": "https://github.com/davidkalil10/n-launcher",
-      "releaseNotes": "N Launcher 0.0.28 adds a **Game language** override for Switch 2 `.nup` games (so users who keep their console in English for exploits like CivSwitch can still play in their native language) and updates the compatibility list:\n\n- **Game language override (`L → Settings → Game language (Switch 2)`):** choose **System (default)** or force a specific language for Switch 2 `.nup` titles — including **Português (BR) (`pt-BR`)**, **Español (LatAm) (`es-419`)**, **Español (ES) (`es`)**, **English (US / UK)**, **Français (FR / CA)**, **Deutsch**, **Italiano**, **Nederlands**, **Russian**, **Japanese**, **Korean**, and **Chinese (Simp. / Trad.)**. Intercepts `nn::oe::GetDesiredLanguage` as well as `appletOE` (`IApplicationFunctions::GetDesiredLanguage`, cmd 21) and `set` (`GetLanguageCode`, cmd 0) IPC replies. Validated on console.\n- **Compatibility list updated ([docs/COMPATIBILITY.md](../../doc…"
+      "releaseNotes": "Rolling test build from `codex/switch1-support` (`d533d92`, run #46870754311). Opt-in via L -> App settings -> Update channel: Test (Beta). Does not affect Stable users."
     },
     {
       "id": "eden-nx2",
@@ -147,8 +143,8 @@
       "image": "assets/projects/eden-nx2.png",
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
-      "stars": 34,
-      "downloads": 713,
+      "stars": 33,
+      "downloads": 746,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -200,7 +196,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 193,
+      "downloads": 196,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -252,7 +248,7 @@
       "version": "v1.4.1",
       "updatedAt": "2026-11-19",
       "stars": 10,
-      "downloads": 162,
+      "downloads": 165,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -362,7 +358,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 20,
-      "downloads": 216,
+      "downloads": 227,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -484,7 +480,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 95,
+      "downloads": 97,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -542,7 +538,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 104,
+      "downloads": 107,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -600,7 +596,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 118,
+      "downloads": 121,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -658,7 +654,7 @@
       "version": "v1.0.31pre1-switch2",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 132,
+      "downloads": 140,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -716,7 +712,7 @@
       "version": "v0.1.11",
       "updatedAt": "2026-11-28",
       "stars": 6,
-      "downloads": 94,
+      "downloads": 96,
       "badge": {
         "pt": "Ferramenta",
         "en": "Tool"
@@ -774,7 +770,7 @@
       "version": "v1.2.8",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 699,
+      "downloads": 709,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -852,7 +848,7 @@
       "version": "v0.2.18",
       "updatedAt": "2026-11-15",
       "stars": 7,
-      "downloads": 312,
+      "downloads": 317,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -930,7 +926,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-15",
       "stars": 1,
-      "downloads": 134,
+      "downloads": 140,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1007,8 +1003,8 @@
       "image": "assets/projects/heroes-lore-zero.png",
       "version": "v1.0.18",
       "updatedAt": "2026-11-15",
-      "stars": 6,
-      "downloads": 579,
+      "stars": 7,
+      "downloads": 595,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1084,7 +1080,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 5,
-      "downloads": 140,
+      "downloads": 148,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
