@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T19:00:21.236Z",
+  "generatedAt": "2026-12-03T20:06:17.959Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -85,10 +85,10 @@
         "Switch 2"
       ],
       "image": "assets/projects/n-launcher.jpg",
-      "version": "beta-latest",
-      "updatedAt": "2026-12-02",
-      "stars": 38,
-      "downloads": 3557,
+      "version": "v0.0.31",
+      "updatedAt": "2026-12-03",
+      "stars": 45,
+      "downloads": 4080,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -110,24 +110,28 @@
       "primaryAction": {
         "type": "download",
         "label": {
-          "pt": "Baixar n-launcher.nro",
-          "en": "Download n-launcher.nro"
+          "pt": "Baixar N-Launcher-v0.0.31-Switch2.zip",
+          "en": "Download N-Launcher-v0.0.31-Switch2.zip"
         },
-        "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/n-launcher.nro"
+        "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.31/N-Launcher-v0.0.31-Switch2.zip"
       },
       "assets": [
         {
+          "name": "N-Launcher-v0.0.31-Switch2.zip",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.31/N-Launcher-v0.0.31-Switch2.zip"
+        },
+        {
           "name": "n-launcher.nro",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/n-launcher.nro"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.31/n-launcher.nro"
         },
         {
           "name": "update.ini",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/update.ini"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.31/update.ini"
         }
       ],
-      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/beta-latest",
+      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.31",
       "sourceUrl": "https://github.com/davidkalil10/n-launcher",
-      "releaseNotes": "Rolling test build from `codex/switch1-support` (`d533d92`, run #46870754311). Opt-in via L -> App settings -> Update channel: Test (Beta). Does not affect Stable users."
+      "releaseNotes": "N Launcher 0.0.31 fixes dynamic `.nro` symbol resolution in the Switch 2 generic loader — unlocking **Mario Tennis Fever** at full native NVN speed — and adds the startup heap growth hook for *Mario Kart World*:\n\n- **Dynamic `.nro` lazy-binding fix (`nx2-game.nro`):**\n  - Fixed the calling signature of `nn::ro`'s `g_pLookupGlobalManualFunctionPointerE` (`manual_lookup`) from 1 argument `(name)` to the real 2-argument signature `(NULL, name)`. Previously, passing the symbol name in `x0` caused an immediate data abort when games called functions imported from a dynamically loaded `.nro` module.\n- ***Mario Kart World* startup heap growth hook (`nx2-game.nro`):**\n  - Scoped exclusively to `0400c3f00006e000`: intercepts the initial `7206 MiB` `AllocateMemoryBlock` call and grows the SDK heap to `7280 MiB` via `nn::os::SetMemoryHeapSize` before forwarding (still requires a host title with suff…"
     },
     {
       "id": "eden-nx2",
@@ -144,7 +148,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 33,
-      "downloads": 746,
+      "downloads": 788,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -196,7 +200,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 196,
+      "downloads": 205,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -248,7 +252,7 @@
       "version": "v1.4.1",
       "updatedAt": "2026-11-19",
       "stars": 10,
-      "downloads": 165,
+      "downloads": 169,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -358,7 +362,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 20,
-      "downloads": 227,
+      "downloads": 239,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -480,7 +484,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 97,
+      "downloads": 102,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -538,7 +542,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 107,
+      "downloads": 113,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -596,7 +600,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 121,
+      "downloads": 131,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -654,7 +658,7 @@
       "version": "v1.0.31pre1-switch2",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 140,
+      "downloads": 145,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -712,7 +716,7 @@
       "version": "v0.1.11",
       "updatedAt": "2026-11-28",
       "stars": 6,
-      "downloads": 96,
+      "downloads": 97,
       "badge": {
         "pt": "Ferramenta",
         "en": "Tool"
@@ -770,7 +774,7 @@
       "version": "v1.2.8",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 709,
+      "downloads": 725,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -847,8 +851,8 @@
       "image": "assets/projects/heroes-lore-2.png",
       "version": "v0.2.18",
       "updatedAt": "2026-11-15",
-      "stars": 7,
-      "downloads": 317,
+      "stars": 8,
+      "downloads": 331,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -925,8 +929,8 @@
       "image": "assets/projects/heroes-lore-3.png",
       "version": "v1.0.8",
       "updatedAt": "2026-11-15",
-      "stars": 1,
-      "downloads": 140,
+      "stars": 2,
+      "downloads": 145,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1004,7 +1008,7 @@
       "version": "v1.0.18",
       "updatedAt": "2026-11-15",
       "stars": 7,
-      "downloads": 595,
+      "downloads": 605,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1080,7 +1084,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 5,
-      "downloads": 148,
+      "downloads": 155,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
