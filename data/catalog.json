@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:06:17.959Z",
+  "generatedAt": "2026-12-04T10:15:18.850Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -87,8 +87,8 @@
       "image": "assets/projects/n-launcher.jpg",
       "version": "v0.0.31",
       "updatedAt": "2026-12-03",
-      "stars": 45,
-      "downloads": 4080,
+      "stars": 48,
+      "downloads": 4241,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -148,7 +148,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 33,
-      "downloads": 788,
+      "downloads": 806,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -200,7 +200,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 205,
+      "downloads": 215,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -252,7 +252,7 @@
       "version": "v1.4.1",
       "updatedAt": "2026-11-19",
       "stars": 10,
-      "downloads": 169,
+      "downloads": 170,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -361,8 +361,8 @@
       "image": "assets/projects/super-moonlight-nx2.jpg",
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
-      "stars": 20,
-      "downloads": 239,
+      "stars": 21,
+      "downloads": 243,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -484,7 +484,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 102,
+      "downloads": 106,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -542,7 +542,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 113,
+      "downloads": 119,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -600,7 +600,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 131,
+      "downloads": 138,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -658,7 +658,7 @@
       "version": "v1.0.31pre1-switch2",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 145,
+      "downloads": 150,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -774,7 +774,7 @@
       "version": "v1.2.8",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 725,
+      "downloads": 728,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -852,7 +852,7 @@
       "version": "v0.2.18",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 331,
+      "downloads": 332,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -930,7 +930,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-15",
       "stars": 2,
-      "downloads": 145,
+      "downloads": 146,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1008,7 +1008,7 @@
       "version": "v1.0.18",
       "updatedAt": "2026-11-15",
       "stars": 7,
-      "downloads": 605,
+      "downloads": 608,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1084,7 +1084,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 5,
-      "downloads": 155,
+      "downloads": 156,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
