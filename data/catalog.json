@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:56:25.275Z",
+  "generatedAt": "2026-12-05T18:32:43.722Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -85,10 +85,10 @@
         "Switch 2"
       ],
       "image": "assets/projects/n-launcher.jpg",
-      "version": "beta-latest",
+      "version": "v0.0.35",
       "updatedAt": "2026-12-05",
       "stars": 50,
-      "downloads": 4880,
+      "downloads": 5142,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -110,24 +110,28 @@
       "primaryAction": {
         "type": "download",
         "label": {
-          "pt": "Baixar n-launcher.nro",
-          "en": "Download n-launcher.nro"
+          "pt": "Baixar N-Launcher-v0.0.35-Switch2.zip",
+          "en": "Download N-Launcher-v0.0.35-Switch2.zip"
         },
-        "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/n-launcher.nro"
+        "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.35/N-Launcher-v0.0.35-Switch2.zip"
       },
       "assets": [
         {
+          "name": "N-Launcher-v0.0.35-Switch2.zip",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.35/N-Launcher-v0.0.35-Switch2.zip"
+        },
+        {
           "name": "n-launcher.nro",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/n-launcher.nro"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.35/n-launcher.nro"
         },
         {
           "name": "update.ini",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/update.ini"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.35/update.ini"
         }
       ],
-      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/beta-latest",
+      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.35",
       "sourceUrl": "https://github.com/davidkalil10/n-launcher",
-      "releaseNotes": "Rolling test build from `codex/switch1-support` (`aefb68e`, run #47480365983). Opt-in via L -> App settings -> Update channel: Test (Beta). Does not affect Stable users."
+      "releaseNotes": "N Launcher 0.0.35 adds support for multi-base `.nup` packages, an opt-in **Direct loader ↔ LayeredFS** switch for `04...` `.nup` titles, and updates the compatibility list with **Drag x Drive** confirmed working:\n\n- **Multi-base `.nup` package support (`src/archive.hpp`):**\n  - `.nup` containers carrying multiple `kind == 0` base packages (such as Switch 2 Edition dumps combining `01...` and `04...` packages) are no longer rejected with `\"Multiple base titles not supported\"`. N Launcher now matches `nx2-game.nro` layer handling (preferring `04...` base IDs and supporting up to 16 base/update layers).\n- **Direct loader ↔ LayeredFS mode toggle for `04...` `.nup` titles (`Y → Game options`):**\n  - Added `Mode: Direct loader (switch to LayeredFS)` (`force_lfs=1` in `game.cfg`) so users can test Switch 2 Edition `.nup` titles that use Switch 1 `nvdrv` graphics via LayeredFS without affecting…"
     },
     {
       "id": "eden-nx2",
@@ -144,7 +148,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 33,
-      "downloads": 862,
+      "downloads": 897,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -196,7 +200,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 223,
+      "downloads": 224,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -357,8 +361,8 @@
       "image": "assets/projects/super-moonlight-nx2.jpg",
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
-      "stars": 21,
-      "downloads": 259,
+      "stars": 22,
+      "downloads": 264,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -480,7 +484,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 111,
+      "downloads": 112,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -538,7 +542,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 123,
+      "downloads": 124,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -596,7 +600,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 147,
+      "downloads": 149,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -770,7 +774,7 @@
       "version": "v1.2.8",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 737,
+      "downloads": 739,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -848,7 +852,7 @@
       "version": "v0.2.18",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 336,
+      "downloads": 337,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1004,7 +1008,7 @@
       "version": "v1.0.18",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 618,
+      "downloads": 624,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
