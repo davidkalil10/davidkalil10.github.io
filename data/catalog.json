@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:10:04.309Z",
+  "generatedAt": "2026-12-06T17:03:27.587Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -85,10 +85,10 @@
         "Switch 2"
       ],
       "image": "assets/projects/n-launcher.jpg",
-      "version": "beta-latest",
+      "version": "v0.0.38",
       "updatedAt": "2026-12-06",
-      "stars": 51,
-      "downloads": 5521,
+      "stars": 52,
+      "downloads": 5842,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -110,24 +110,28 @@
       "primaryAction": {
         "type": "download",
         "label": {
-          "pt": "Baixar n-launcher.nro",
-          "en": "Download n-launcher.nro"
+          "pt": "Baixar N-Launcher-v0.0.38-Switch2.zip",
+          "en": "Download N-Launcher-v0.0.38-Switch2.zip"
         },
-        "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/n-launcher.nro"
+        "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.38/N-Launcher-v0.0.38-Switch2.zip"
       },
       "assets": [
         {
+          "name": "N-Launcher-v0.0.38-Switch2.zip",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.38/N-Launcher-v0.0.38-Switch2.zip"
+        },
+        {
           "name": "n-launcher.nro",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/n-launcher.nro"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.38/n-launcher.nro"
         },
         {
           "name": "update.ini",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/update.ini"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.38/update.ini"
         }
       ],
-      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/beta-latest",
+      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.38",
       "sourceUrl": "https://github.com/davidkalil10/n-launcher",
-      "releaseNotes": "Rolling test build from `codex/switch1-support` (`c8d92c5`, run #47603846536). Opt-in via L -> App settings -> Update channel: Test (Beta). Does not affect Stable users."
+      "releaseNotes": "N Launcher 0.0.38 unlocks **Hyrule Warriors: Age of Imprisonment** automatically on console without requiring any external patch file:\n\n- **Built-in NVN graphics pool fix for Hyrule Warriors: Age of Imprisonment (`04003f40232de000`, `v196608`):**\n  - Special thanks to **`Kupie`** (from `Olmectron/nx2-flow #46`) for analyzing the game's hardcoded startup memory pools (`5050 MiB` + `3256 MiB` + `420 MiB`).\n  - N Launcher now automatically applies a verified 2-instruction `-512 MiB` NVN graphics pool reduction (`4655 → 4143 MiB` child / `5050 → 4538 MiB` backing pool) on `main` (`build ID 659CB288B5C5B2B49853ADD616C0D5BF4EA4E1BA`) so it fits cleanly inside standard Switch 2 hosts such as *Split Fiction* (`8602 MB` free heap) with Automatic memory — no external `.ips32` file needed.\n  - Runs after user `exefs_patches/` and `mods/` and verifies the original instructions before patching, so an…"
     },
     {
       "id": "eden-nx2",
@@ -143,8 +147,8 @@
       "image": "assets/projects/eden-nx2.png",
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
-      "stars": 33,
-      "downloads": 924,
+      "stars": 32,
+      "downloads": 945,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -196,7 +200,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 228,
+      "downloads": 233,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -248,7 +252,7 @@
       "version": "v1.4.1",
       "updatedAt": "2026-11-19",
       "stars": 10,
-      "downloads": 174,
+      "downloads": 176,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -358,7 +362,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 22,
-      "downloads": 272,
+      "downloads": 279,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -480,7 +484,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 116,
+      "downloads": 118,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -538,7 +542,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 132,
+      "downloads": 137,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -596,7 +600,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 154,
+      "downloads": 156,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -654,7 +658,7 @@
       "version": "v1.0.31pre1-switch2",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 153,
+      "downloads": 154,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -770,7 +774,7 @@
       "version": "v1.2.8",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 742,
+      "downloads": 748,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -848,7 +852,7 @@
       "version": "v0.2.18",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 342,
+      "downloads": 349,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -926,7 +930,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-15",
       "stars": 2,
-      "downloads": 157,
+      "downloads": 159,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1004,7 +1008,7 @@
       "version": "v1.0.18",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 628,
+      "downloads": 634,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1080,7 +1084,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 5,
-      "downloads": 161,
+      "downloads": 167,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
