@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T18:32:43.722Z",
+  "generatedAt": "2026-12-06T00:33:20.056Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -85,10 +85,10 @@
         "Switch 2"
       ],
       "image": "assets/projects/n-launcher.jpg",
-      "version": "v0.0.35",
+      "version": "v0.0.36",
       "updatedAt": "2026-12-05",
       "stars": 50,
-      "downloads": 5142,
+      "downloads": 5340,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -110,28 +110,28 @@
       "primaryAction": {
         "type": "download",
         "label": {
-          "pt": "Baixar N-Launcher-v0.0.35-Switch2.zip",
-          "en": "Download N-Launcher-v0.0.35-Switch2.zip"
+          "pt": "Baixar N-Launcher-v0.0.36-Switch2.zip",
+          "en": "Download N-Launcher-v0.0.36-Switch2.zip"
         },
-        "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.35/N-Launcher-v0.0.35-Switch2.zip"
+        "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.36/N-Launcher-v0.0.36-Switch2.zip"
       },
       "assets": [
         {
-          "name": "N-Launcher-v0.0.35-Switch2.zip",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.35/N-Launcher-v0.0.35-Switch2.zip"
+          "name": "N-Launcher-v0.0.36-Switch2.zip",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.36/N-Launcher-v0.0.36-Switch2.zip"
         },
         {
           "name": "n-launcher.nro",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.35/n-launcher.nro"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.36/n-launcher.nro"
         },
         {
           "name": "update.ini",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.35/update.ini"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.36/update.ini"
         }
       ],
-      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.35",
+      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.36",
       "sourceUrl": "https://github.com/davidkalil10/n-launcher",
-      "releaseNotes": "N Launcher 0.0.35 adds support for multi-base `.nup` packages, an opt-in **Direct loader ↔ LayeredFS** switch for `04...` `.nup` titles, and updates the compatibility list with **Drag x Drive** confirmed working:\n\n- **Multi-base `.nup` package support (`src/archive.hpp`):**\n  - `.nup` containers carrying multiple `kind == 0` base packages (such as Switch 2 Edition dumps combining `01...` and `04...` packages) are no longer rejected with `\"Multiple base titles not supported\"`. N Launcher now matches `nx2-game.nro` layer handling (preferring `04...` base IDs and supporting up to 16 base/update layers).\n- **Direct loader ↔ LayeredFS mode toggle for `04...` `.nup` titles (`Y → Game options`):**\n  - Added `Mode: Direct loader (switch to LayeredFS)` (`force_lfs=1` in `game.cfg`) so users can test Switch 2 Edition `.nup` titles that use Switch 1 `nvdrv` graphics via LayeredFS without affecting…"
+      "releaseNotes": "N Launcher 0.0.36 raises the NSO/program preparation limit to support large Switch 2 executables — unlocking **Resident Evil 4 (`BioHazard RE:4`)** on console:\n\n- **Large NSO / program segment support (`src/program.cpp`, `src/archive.hpp`):**\n  - Raised the per-module preparation limit from `256 MiB` to **`1024 MiB` (1 GiB)**, fixing `\"Invalid or too large NSO segment\"` on titles with large executables (such as RE Engine games like *BioHazard RE:4*).\n- **Compatibility list (`docs/COMPATIBILITY.md`):**\n  - **Resident Evil 4 (`BioHazard RE:4`, Switch 2 · Split NUP):** added as **Working** (validated on console over *Split Fiction*).\n  - **PRAGMATA (Switch 2 · NUP):** added as **Working** (validated on console over *Split Fiction*).\n  - **Mario Kart 8 Deluxe (`v4.0.1`, SW1 · Split NSP):** documented as `Not working yet` over *Pokémon Sword* / *Pokémon Legends: Arceus*."
     },
     {
       "id": "eden-nx2",
@@ -148,7 +148,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 33,
-      "downloads": 897,
+      "downloads": 908,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -200,7 +200,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 224,
+      "downloads": 226,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -252,7 +252,7 @@
       "version": "v1.4.1",
       "updatedAt": "2026-11-19",
       "stars": 10,
-      "downloads": 173,
+      "downloads": 174,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -362,7 +362,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 22,
-      "downloads": 264,
+      "downloads": 270,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -484,7 +484,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 112,
+      "downloads": 113,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -542,7 +542,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 124,
+      "downloads": 126,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -600,7 +600,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 149,
+      "downloads": 152,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -658,7 +658,7 @@
       "version": "v1.0.31pre1-switch2",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 151,
+      "downloads": 152,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -774,7 +774,7 @@
       "version": "v1.2.8",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 739,
+      "downloads": 741,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -852,7 +852,7 @@
       "version": "v0.2.18",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 337,
+      "downloads": 339,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -930,7 +930,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-15",
       "stars": 2,
-      "downloads": 155,
+      "downloads": 157,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
