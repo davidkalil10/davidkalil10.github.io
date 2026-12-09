@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:36:22.780Z",
+  "generatedAt": "2026-12-09T13:37:18.145Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -85,10 +85,10 @@
         "Switch 2"
       ],
       "image": "assets/projects/n-launcher.jpg",
-      "version": "beta-latest",
+      "version": "v0.0.44",
       "updatedAt": "2026-12-09",
-      "stars": 66,
-      "downloads": 7916,
+      "stars": 68,
+      "downloads": 8169,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -110,24 +110,28 @@
       "primaryAction": {
         "type": "download",
         "label": {
-          "pt": "Baixar n-launcher.nro",
-          "en": "Download n-launcher.nro"
+          "pt": "Baixar N-Launcher-v0.0.44-Switch2.zip",
+          "en": "Download N-Launcher-v0.0.44-Switch2.zip"
         },
-        "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/n-launcher.nro"
+        "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.44/N-Launcher-v0.0.44-Switch2.zip"
       },
       "assets": [
         {
+          "name": "N-Launcher-v0.0.44-Switch2.zip",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.44/N-Launcher-v0.0.44-Switch2.zip"
+        },
+        {
           "name": "n-launcher.nro",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/n-launcher.nro"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.44/n-launcher.nro"
         },
         {
           "name": "update.ini",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/update.ini"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.44/update.ini"
         }
       ],
-      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/beta-latest",
+      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.44",
       "sourceUrl": "https://github.com/davidkalil10/n-launcher",
-      "releaseNotes": "Rolling test build from `codex/switch1-support` (`25ee2a3`, run #48200218112). Opt-in via L -> App settings -> Update channel: Test (Beta). Does not affect Stable users."
+      "releaseNotes": "N Launcher 0.0.44 merges **PR #34 by `@chinchila`** — adding Switch 1 **SD-backed DLC support**, **NCA compression-layer RomFS decompression** (with 4 MiB buffered read/write optimization), and **automatic donor startup-logo dismissal** — unlocking **4 new Switch 1 titles** and bringing confirmed compatibility to **28 Switch 2** and **20 Switch 1** titles (**48 total**):\n\n- **NCA compression-layer RomFS decompression (`src/sw1_container.cpp`, PR #34 by `@chinchila` + 4 MiB I/O buffering):**\n  - Newer Switch 1 titles store their RomFS through the NCA compression layer (`fs_header + 0x178` BKTR table with stored, zero, and LZ4 blocks). Previously, the raw compressed level was copied as-is, producing truncated/still-compressed `romfs.bin` files that crashed on boot.\n  - Base, full update, BKTR update, and DLC extractions now transparently decompress the NCA compression layer using a 4 MiB r…"
     },
     {
       "id": "eden-nx2",
@@ -144,7 +148,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 32,
-      "downloads": 1034,
+      "downloads": 1053,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -196,7 +200,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 246,
+      "downloads": 250,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -358,7 +362,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 22,
-      "downloads": 302,
+      "downloads": 306,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -480,7 +484,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 126,
+      "downloads": 129,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -538,7 +542,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 154,
+      "downloads": 158,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -596,7 +600,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 164,
+      "downloads": 168,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -770,7 +774,7 @@
       "version": "v1.2.8",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 760,
+      "downloads": 768,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -848,7 +852,7 @@
       "version": "v0.2.18",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 358,
+      "downloads": 363,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -926,7 +930,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-15",
       "stars": 2,
-      "downloads": 166,
+      "downloads": 167,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1004,7 +1008,7 @@
       "version": "v1.0.18",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 657,
+      "downloads": 664,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1080,7 +1084,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 5,
-      "downloads": 178,
+      "downloads": 179,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
