@@ -74,6 +74,58 @@
   ],
   "projects": [
     {
+      "id": "sons-of-sparta-nx2",
+      "repo": "davidkalil10/Sons_of_Sparta_NX2",
+      "title": "Sons of Sparta NX2",
+      "category": "switch2",
+      "platforms": [
+        "switch2"
+      ],
+      "platformLabels": [
+        "Switch 2"
+      ],
+      "image": "assets/projects/sons-of-sparta-nx2.jpg",
+      "version": "v0.1.0",
+      "updatedAt": "2026-12-10",
+      "stars": 1,
+      "downloads": 0,
+      "badge": {
+        "pt": "Port PS4",
+        "en": "PS4 Port"
+      },
+      "summary": {
+        "pt": "Port/runner homebrew experimental de God of War: Sons of Sparta (PS4 — CUSA57767) para Nintendo Switch 2, construído sobre bloodborne-ounce, shadPS4 e ounce-devkit.",
+        "en": "Experimental homebrew port/runner of God of War: Sons of Sparta (PS4 — CUSA57767) for Nintendo Switch 2, built on bloodborne-ounce, shadPS4, and ounce-devkit."
+      },
+      "note": {
+        "title": {
+          "pt": "O que você precisa",
+          "en": "What you need"
+        },
+        "body": {
+          "pt": "Não inclui arquivos do jogo, firmware ou chaves. É necessário fornecer sua própria cópia legalmente extraída e descriptografada de God of War: Sons of Sparta (PS4 — CUSA57767).",
+          "en": "Contains no copyrighted game files, firmware, or keys. You must supply your own legally dumped, decrypted PS4 copy of God of War: Sons of Sparta (CUSA57767)."
+        }
+      },
+      "primaryAction": {
+        "type": "download",
+        "label": {
+          "pt": "Baixar sons-of-sparta-nx2.nro",
+          "en": "Download sons-of-sparta-nx2.nro"
+        },
+        "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.1.0/sons-of-sparta-nx2.nro"
+      },
+      "assets": [
+        {
+          "name": "sons-of-sparta-nx2.nro",
+          "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.1.0/sons-of-sparta-nx2.nro"
+        }
+      ],
+      "releaseUrl": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/tag/v0.1.0",
+      "sourceUrl": "https://github.com/davidkalil10/Sons_of_Sparta_NX2",
+      "releaseNotes": "First official playable experimental release of God of War: Sons of Sparta (PS4 — CUSA57767) for Nintendo Switch 2, built on bloodborne-ounce, shadPS4, and ounce-devkit. Boots cleanly through eboot.bin, Unity 2022 LTS, IL2CPP, and all 12 pre-linked PS4/Unity PRXs."
+    },
+    {
       "id": "n-launcher",
       "repo": "davidkalil10/n-launcher",
       "title": "N Launcher",
