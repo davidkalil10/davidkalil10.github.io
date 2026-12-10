@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:34:59.824Z",
+  "generatedAt": "2026-12-10T20:11:28.317Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -85,10 +85,10 @@
         "Switch 2"
       ],
       "image": "assets/projects/sons-of-sparta-nx2.jpg",
-      "version": "v0.1.0",
+      "version": "v0.1.1",
       "updatedAt": "2026-12-10",
-      "stars": 1,
-      "downloads": 0,
+      "stars": 3,
+      "downloads": 11,
       "badge": {
         "pt": "Port PS4",
         "en": "PS4 Port"
@@ -113,17 +113,25 @@
           "pt": "Baixar sons-of-sparta-nx2.nro",
           "en": "Download sons-of-sparta-nx2.nro"
         },
-        "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.1.0/sons-of-sparta-nx2.nro"
+        "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.1.1/sons-of-sparta-nx2.nro"
       },
       "assets": [
         {
           "name": "sons-of-sparta-nx2.nro",
-          "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.1.0/sons-of-sparta-nx2.nro"
+          "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.1.1/sons-of-sparta-nx2.nro"
+        },
+        {
+          "name": "symbols.txt",
+          "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.1.1/symbols.txt"
+        },
+        {
+          "name": "version.txt",
+          "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.1.1/version.txt"
         }
       ],
-      "releaseUrl": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/tag/v0.1.0",
+      "releaseUrl": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/tag/v0.1.1",
       "sourceUrl": "https://github.com/davidkalil10/Sons_of_Sparta_NX2",
-      "releaseNotes": "First official playable experimental release of God of War: Sons of Sparta (PS4 — CUSA57767) for Nintendo Switch 2, built on bloodborne-ounce, shadPS4, and ounce-devkit. Boots cleanly through eboot.bin, Unity 2022 LTS, IL2CPP, and all 12 pre-linked PS4/Unity PRXs."
+      "releaseNotes": "## ⚔️ Sons of Sparta NX2 `v0.1.1` — Touchpad Menu Fix & Switch 2 Touchscreen Support\n\nFollow-up release to `v0.1.0` fixing the in-game crash when opening the PS4 Touchpad menu (`-`) and adding direct **Switch 2 Touchscreen → DualShock 4 Touchpad** emulation!\n\n> **Disclaimer:** This release contains **no copyrighted game files, firmware files, encryption keys, or recompiled game code**. You must supply your own legally dumped, decrypted PS4 copy of *God of War: Sons of Sparta* (`CUSA57767`).\n\n---\n\n### ✨ What's New in `v0.1.1`\n- **Fixed crash when pressing `-` (Touchpad menu / map) in-game:**\n  - Opening the touchpad menu compiled a Unity fragment shader permutation with compressed export (`EXP COMPR=1`) while `SPI_SHADER_COL_FORMAT` was set to `R_32` (`1`), triggering an `UNREACHABLE_MSG` abort in `shader_recompiler/frontend/translate/export.cpp`.\n  - `NumberFormatCompressed()`, `MaskFrom…"
     },
     {
       "id": "n-launcher",
@@ -139,8 +147,8 @@
       "image": "assets/projects/n-launcher.jpg",
       "version": "beta-latest",
       "updatedAt": "2026-12-10",
-      "stars": 68,
-      "downloads": 8748,
+      "stars": 70,
+      "downloads": 9163,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -179,7 +187,7 @@
       ],
       "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/beta-latest",
       "sourceUrl": "https://github.com/davidkalil10/n-launcher",
-      "releaseNotes": "Rolling test build from `codex/switch1-support` (`6c006a9`, run #48467020041). Opt-in via L -> App settings -> Update channel: Test (Beta). Does not affect Stable users."
+      "releaseNotes": "Rolling test build from `codex/switch1-support` (`2acc4cb`, run #48551668497). Opt-in via L -> App settings -> Update channel: Test (Beta). Does not affect Stable users."
     },
     {
       "id": "eden-nx2",
@@ -196,7 +204,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 32,
-      "downloads": 1076,
+      "downloads": 1094,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -248,7 +256,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 254,
+      "downloads": 258,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -300,7 +308,7 @@
       "version": "v1.4.1",
       "updatedAt": "2026-11-19",
       "stars": 10,
-      "downloads": 179,
+      "downloads": 180,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -410,7 +418,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 22,
-      "downloads": 313,
+      "downloads": 317,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -532,7 +540,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 131,
+      "downloads": 132,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -590,7 +598,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 162,
+      "downloads": 164,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -648,7 +656,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 170,
+      "downloads": 172,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -706,7 +714,7 @@
       "version": "v1.0.31pre1-switch2",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 161,
+      "downloads": 162,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -822,7 +830,7 @@
       "version": "v1.2.8",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 772,
+      "downloads": 774,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -900,7 +908,7 @@
       "version": "v0.2.18",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 365,
+      "downloads": 366,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -978,7 +986,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-15",
       "stars": 2,
-      "downloads": 169,
+      "downloads": 171,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1055,8 +1063,8 @@
       "image": "assets/projects/heroes-lore-zero.png",
       "version": "v1.0.18",
       "updatedAt": "2026-11-15",
-      "stars": 8,
-      "downloads": 669,
+      "stars": 9,
+      "downloads": 672,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1132,7 +1140,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 5,
-      "downloads": 181,
+      "downloads": 182,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
