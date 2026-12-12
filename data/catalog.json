@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:11:38.664Z",
+  "generatedAt": "2026-12-12T03:19:59.416Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -88,7 +88,7 @@
       "version": "v0.1.1",
       "updatedAt": "2026-12-10",
       "stars": 4,
-      "downloads": 18,
+      "downloads": 20,
       "badge": {
         "pt": "Port PS4",
         "en": "PS4 Port"
@@ -147,8 +147,8 @@
       "image": "assets/projects/n-launcher.jpg",
       "version": "beta-latest",
       "updatedAt": "2026-12-10",
-      "stars": 71,
-      "downloads": 9524,
+      "stars": 74,
+      "downloads": 9979,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -204,7 +204,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 32,
-      "downloads": 1122,
+      "downloads": 1167,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -256,7 +256,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 264,
+      "downloads": 269,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -308,7 +308,7 @@
       "version": "v1.4.1",
       "updatedAt": "2026-11-19",
       "stars": 10,
-      "downloads": 181,
+      "downloads": 185,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -418,7 +418,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 22,
-      "downloads": 318,
+      "downloads": 321,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -540,7 +540,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 133,
+      "downloads": 134,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -598,7 +598,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 165,
+      "downloads": 170,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -656,7 +656,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 174,
+      "downloads": 175,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -772,7 +772,7 @@
       "version": "v0.1.11",
       "updatedAt": "2026-11-28",
       "stars": 6,
-      "downloads": 103,
+      "downloads": 104,
       "badge": {
         "pt": "Ferramenta",
         "en": "Tool"
@@ -830,7 +830,7 @@
       "version": "v1.2.8",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 777,
+      "downloads": 781,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -908,7 +908,7 @@
       "version": "v0.2.18",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 368,
+      "downloads": 373,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1064,7 +1064,7 @@
       "version": "v1.0.18",
       "updatedAt": "2026-11-15",
       "stars": 10,
-      "downloads": 679,
+      "downloads": 683,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1140,7 +1140,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 5,
-      "downloads": 183,
+      "downloads": 184,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
