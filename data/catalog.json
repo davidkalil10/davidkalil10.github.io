@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T07:43:56.608Z",
+  "generatedAt": "2026-12-13T23:09:47.536Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -147,8 +147,8 @@
       "image": "assets/projects/n-launcher.jpg",
       "version": "beta-latest",
       "updatedAt": "2026-12-10",
-      "stars": 77,
-      "downloads": 10600,
+      "stars": 78,
+      "downloads": 10925,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -204,7 +204,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 32,
-      "downloads": 1223,
+      "downloads": 1263,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -256,7 +256,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 291,
+      "downloads": 297,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -418,7 +418,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 22,
-      "downloads": 328,
+      "downloads": 331,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -540,7 +540,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 136,
+      "downloads": 137,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -598,7 +598,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 173,
+      "downloads": 176,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -656,7 +656,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 179,
+      "downloads": 181,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -714,7 +714,7 @@
       "version": "v1.0.31pre1-switch2",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 163,
+      "downloads": 166,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -830,7 +830,7 @@
       "version": "v1.2.8",
       "updatedAt": "2026-11-15",
       "stars": 9,
-      "downloads": 786,
+      "downloads": 791,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -908,7 +908,7 @@
       "version": "v0.2.18",
       "updatedAt": "2026-11-15",
       "stars": 9,
-      "downloads": 379,
+      "downloads": 382,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -986,7 +986,7 @@
       "version": "v1.0.9",
       "updatedAt": "2026-12-13",
       "stars": 3,
-      "downloads": 191,
+      "downloads": 197,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1064,7 +1064,7 @@
       "version": "v1.0.18",
       "updatedAt": "2026-11-15",
       "stars": 11,
-      "downloads": 690,
+      "downloads": 693,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1140,7 +1140,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 6,
-      "downloads": 189,
+      "downloads": 191,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
