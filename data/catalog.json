@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T18:39:34.826Z",
+  "generatedAt": "2026-12-13T07:43:56.608Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -148,7 +148,7 @@
       "version": "beta-latest",
       "updatedAt": "2026-12-10",
       "stars": 77,
-      "downloads": 10320,
+      "downloads": 10600,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -204,7 +204,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 32,
-      "downloads": 1194,
+      "downloads": 1223,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -256,7 +256,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 279,
+      "downloads": 291,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -308,7 +308,7 @@
       "version": "v1.4.1",
       "updatedAt": "2026-11-19",
       "stars": 10,
-      "downloads": 186,
+      "downloads": 187,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -418,7 +418,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 22,
-      "downloads": 324,
+      "downloads": 328,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -540,7 +540,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 135,
+      "downloads": 136,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -598,7 +598,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 171,
+      "downloads": 173,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -656,7 +656,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 177,
+      "downloads": 179,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -830,7 +830,7 @@
       "version": "v1.2.8",
       "updatedAt": "2026-11-15",
       "stars": 9,
-      "downloads": 783,
+      "downloads": 786,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -908,7 +908,7 @@
       "version": "v0.2.18",
       "updatedAt": "2026-11-15",
       "stars": 9,
-      "downloads": 376,
+      "downloads": 379,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -983,10 +983,10 @@
         "Switch 2"
       ],
       "image": "assets/projects/heroes-lore-3.png",
-      "version": "v1.0.8",
-      "updatedAt": "2026-12-12",
-      "stars": 2,
-      "downloads": 178,
+      "version": "v1.0.9",
+      "updatedAt": "2026-12-13",
+      "stars": 3,
+      "downloads": 191,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1011,35 +1011,35 @@
           "pt": "Baixar HeroesLore3.exe",
           "en": "Download HeroesLore3.exe"
         },
-        "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.8/HeroesLore3.exe"
+        "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.9/HeroesLore3.exe"
       },
       "assets": [
         {
           "name": "HeroesLore3.exe",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.8/HeroesLore3.exe"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.9/HeroesLore3.exe"
         },
         {
           "name": "heroes_lore_3.nro",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.8/heroes_lore_3.nro"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.9/heroes_lore_3.nro"
         },
         {
           "name": "heroes_lore_3_android_arm64.apk",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.8/heroes_lore_3_android_arm64.apk"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.9/heroes_lore_3_android_arm64.apk"
         },
         {
           "name": "heroes_lore_3_android_universal.apk",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.8/heroes_lore_3_android_universal.apk"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.9/heroes_lore_3_android_universal.apk"
         },
         {
           "name": "heroes_lore_3_linux_x86_64.AppImage",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.8/heroes_lore_3_linux_x86_64.AppImage"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.9/heroes_lore_3_linux_x86_64.AppImage"
         },
         {
-          "name": "heroes_lore_3_switch2.nro",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.8/heroes_lore_3_switch2.nro"
+          "name": "heroes_lore_3_macos_arm64.zip",
+          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.9/heroes_lore_3_macos_arm64.zip"
         }
       ],
-      "releaseUrl": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/tag/v1.0.8",
+      "releaseUrl": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/tag/v1.0.9",
       "sourceUrl": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia",
       "releaseNotes": "## Heroes Lore 3: Stigmata of Gaia Recomp `v1.0.8`\n\n### What's New in `v1.0.8` (`Android versionCode 9`)\n- **Version Bump for Switch OTA Verification Release**:\n  - Clean multiplatform verification release (`v1.0.8`, `Android versionCode 9`) following `v1.0.7`, enabling live end-to-end auto-update & `envSetNextLoad` relaunch testing directly from the Nintendo Switch `v1.0.7` homebrew build (as well as Windows, Linux, and Android).\n\n## Heroes Lore 3: Stigmata of Gaia Recomp `v1.0.7`\n\n### What's New in `v1.0.7` (`Android versionCode 8`)\n- **Nintendo Switch Automatic In-App Update & Relaunch (`.nro` + `envSetNextLoad`)**:\n  - Replaced the manual staging fallback on Nintendo Switch with `install_portable_nro_update`: streams the downloaded `.nro` via `stdio` (`fread`/`fwrite`), validates the `NRO0` header magic, size, and SHA-256 before touching the active executable, flushes saves/configs a…"
     },
@@ -1064,7 +1064,7 @@
       "version": "v1.0.18",
       "updatedAt": "2026-11-15",
       "stars": 11,
-      "downloads": 686,
+      "downloads": 690,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1140,7 +1140,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 6,
-      "downloads": 187,
+      "downloads": 189,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
