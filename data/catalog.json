@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:41:06.519Z",
+  "generatedAt": "2026-12-15T07:56:46.328Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -147,8 +147,8 @@
       "image": "assets/projects/n-launcher.jpg",
       "version": "beta-latest",
       "updatedAt": "2026-12-10",
-      "stars": 79,
-      "downloads": 11156,
+      "stars": 81,
+      "downloads": 11529,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -204,7 +204,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 32,
-      "downloads": 1277,
+      "downloads": 1307,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -256,7 +256,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 299,
+      "downloads": 306,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -308,7 +308,7 @@
       "version": "v1.4.1",
       "updatedAt": "2026-11-19",
       "stars": 10,
-      "downloads": 189,
+      "downloads": 191,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -417,8 +417,8 @@
       "image": "assets/projects/super-moonlight-nx2.jpg",
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
-      "stars": 22,
-      "downloads": 336,
+      "stars": 23,
+      "downloads": 347,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -540,7 +540,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 138,
+      "downloads": 140,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -598,7 +598,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 181,
+      "downloads": 187,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -656,7 +656,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 184,
+      "downloads": 189,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -714,7 +714,7 @@
       "version": "v1.0.31pre1-switch2",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 167,
+      "downloads": 169,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -829,8 +829,8 @@
       "image": "assets/projects/heroes-lore-1.jpg",
       "version": "v1.2.8",
       "updatedAt": "2026-11-15",
-      "stars": 9,
-      "downloads": 794,
+      "stars": 10,
+      "downloads": 803,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -908,7 +908,7 @@
       "version": "v0.2.18",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 382,
+      "downloads": 386,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -986,7 +986,7 @@
       "version": "v1.0.9",
       "updatedAt": "2026-12-13",
       "stars": 4,
-      "downloads": 197,
+      "downloads": 198,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1064,7 +1064,7 @@
       "version": "v1.0.18",
       "updatedAt": "2026-11-15",
       "stars": 11,
-      "downloads": 699,
+      "downloads": 713,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1140,7 +1140,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 6,
-      "downloads": 192,
+      "downloads": 244,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
