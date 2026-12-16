@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:56:46.328Z",
+  "generatedAt": "2026-12-16T03:22:31.938Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -87,7 +87,7 @@
       "image": "assets/projects/sons-of-sparta-nx2.jpg",
       "version": "v0.1.1",
       "updatedAt": "2026-12-10",
-      "stars": 4,
+      "stars": 5,
       "downloads": 21,
       "badge": {
         "pt": "Port PS4",
@@ -147,8 +147,8 @@
       "image": "assets/projects/n-launcher.jpg",
       "version": "beta-latest",
       "updatedAt": "2026-12-10",
-      "stars": 81,
-      "downloads": 11529,
+      "stars": 83,
+      "downloads": 11779,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -204,7 +204,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 32,
-      "downloads": 1307,
+      "downloads": 1330,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -256,7 +256,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 306,
+      "downloads": 317,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -308,7 +308,7 @@
       "version": "v1.4.1",
       "updatedAt": "2026-11-19",
       "stars": 10,
-      "downloads": 191,
+      "downloads": 193,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -418,7 +418,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 23,
-      "downloads": 347,
+      "downloads": 350,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -540,7 +540,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 140,
+      "downloads": 143,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -598,7 +598,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 187,
+      "downloads": 192,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -656,7 +656,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 189,
+      "downloads": 197,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -714,7 +714,7 @@
       "version": "v1.0.31pre1-switch2",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 169,
+      "downloads": 170,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -830,7 +830,7 @@
       "version": "v1.2.8",
       "updatedAt": "2026-11-15",
       "stars": 10,
-      "downloads": 803,
+      "downloads": 804,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -908,7 +908,7 @@
       "version": "v0.2.18",
       "updatedAt": "2026-11-15",
       "stars": 8,
-      "downloads": 386,
+      "downloads": 387,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -986,7 +986,7 @@
       "version": "v1.0.9",
       "updatedAt": "2026-12-13",
       "stars": 4,
-      "downloads": 198,
+      "downloads": 201,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1139,8 +1139,8 @@
       "image": "assets/projects/heroes-lore-5.jpg",
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
-      "stars": 6,
-      "downloads": 244,
+      "stars": 7,
+      "downloads": 256,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
