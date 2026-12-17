@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T08:51:38.113Z",
+  "generatedAt": "2026-12-17T15:28:36.547Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -147,8 +147,8 @@
       "image": "assets/projects/n-launcher.jpg",
       "version": "beta-latest",
       "updatedAt": "2026-12-10",
-      "stars": 87,
-      "downloads": 12273,
+      "stars": 88,
+      "downloads": 12395,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -204,7 +204,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 32,
-      "downloads": 1364,
+      "downloads": 1376,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -256,7 +256,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 328,
+      "downloads": 335,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -308,7 +308,7 @@
       "version": "v1.4.1",
       "updatedAt": "2026-11-19",
       "stars": 10,
-      "downloads": 193,
+      "downloads": 194,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -418,7 +418,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 23,
-      "downloads": 362,
+      "downloads": 366,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -540,7 +540,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 149,
+      "downloads": 152,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -598,7 +598,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 201,
+      "downloads": 205,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -656,7 +656,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 202,
+      "downloads": 203,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -827,10 +827,10 @@
         "Switch 2"
       ],
       "image": "assets/projects/heroes-lore-1.jpg",
-      "version": "v1.2.8",
+      "version": "v1.2.9",
       "updatedAt": "2026-12-17",
       "stars": 10,
-      "downloads": 807,
+      "downloads": 838,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -855,37 +855,37 @@
           "pt": "Baixar heroes_lore.exe",
           "en": "Download heroes_lore.exe"
         },
-        "url": "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp/releases/download/v1.2.8/heroes_lore.exe"
+        "url": "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp/releases/download/v1.2.9/heroes_lore.exe"
       },
       "assets": [
         {
           "name": "heroes_lore.exe",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp/releases/download/v1.2.8/heroes_lore.exe"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp/releases/download/v1.2.9/heroes_lore.exe"
         },
         {
           "name": "heroes_lore.nro",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp/releases/download/v1.2.8/heroes_lore.nro"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp/releases/download/v1.2.9/heroes_lore.nro"
         },
         {
           "name": "heroes_lore_android_arm64.apk",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp/releases/download/v1.2.8/heroes_lore_android_arm64.apk"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp/releases/download/v1.2.9/heroes_lore_android_arm64.apk"
         },
         {
           "name": "heroes_lore_android_universal.apk",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp/releases/download/v1.2.8/heroes_lore_android_universal.apk"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp/releases/download/v1.2.9/heroes_lore_android_universal.apk"
+        },
+        {
+          "name": "heroes_lore_ios.ipa",
+          "url": "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp/releases/download/v1.2.9/heroes_lore_ios.ipa"
         },
         {
           "name": "heroes_lore_linux_x86_64.AppImage",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp/releases/download/v1.2.8/heroes_lore_linux_x86_64.AppImage"
-        },
-        {
-          "name": "heroes_lore_switch2.nro",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp/releases/download/v1.2.8/heroes_lore_switch2.nro"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp/releases/download/v1.2.9/heroes_lore_linux_x86_64.AppImage"
         }
       ],
-      "releaseUrl": "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp/releases/tag/v1.2.8",
+      "releaseUrl": "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp/releases/tag/v1.2.9",
       "sourceUrl": "https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp",
-      "releaseNotes": "**Full Changelog**: https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp/compare/v1.2.7...v1.2.8\n\n\n### Nintendo Switch 2\n\nAdicionado **`heroes_lore_switch2.nro`**, compilado com ounce-devkit 20261115 para executar com kaiHEN/ounce-hbmenu. Inclui os recursos do jogo no RomFS. A build foi enviada pelo Netloader e aprovada no console. Os arquivos das outras plataformas foram preservados.\n\nSHA-256: `ebe6c34957e36a3a208067a4eefee8d13d1af072f3438b8451fb51b7906fe43f`. O arquivo `.sha256` acompanha o NRO.\n\n[Código-fonte exato desta build](https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp/archive/daa804a4326ac75549ae8a15867c2222d2bd0b40.zip) · [Instruções de Switch 2 e builds automáticas](https://github.com/davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp/blob/main/docs/SWITCH2.md)."
+      "releaseNotes": "### Novidades da v1.2.9\n\n#### 🍎 macOS (Apple Silicon — arm64)\n- Adicionado **`heroes_lore_macos_arm64.zip`** com o bundle autocontido **`HeroesLore.app`** (SDL2, SDL2_mixer e assets embutidos, sem dependências externas).\n- **Cloud Save (Google Drive):** backup e restauração de saves integrados via `libcurl`.\n- **Auto-Updater nativo:** verifica novas releases no GitHub, baixa o `.zip`, valida o bundle, substitui o `.app` automaticamente e reinicia o jogo.\n- Saves armazenados em `~/Library/Application Support/DavidKalilBraga/HeroesLore`.\n\n#### 📱 iOS (iPhone / iPad — arm64)\n- Adicionado **`heroes_lore_ios.ipa`** pronto para sideload via AltStore, SideStore, Sideloadly ou Xcode (iOS 15+).\n- Controles virtuais touchscreen e suporte completo a telas Retina (incluindo menus e overlays).\n- **Cloud Save (Google Drive):** backup e restauração nativos usando `NSURLSession`.\n- **Verificação de atu…"
     },
     {
       "id": "heroes-lore-2",
@@ -905,10 +905,10 @@
         "Switch 2"
       ],
       "image": "assets/projects/heroes-lore-2.png",
-      "version": "v0.2.18",
-      "updatedAt": "2026-11-15",
+      "version": "v0.2.19",
+      "updatedAt": "2026-12-17",
       "stars": 8,
-      "downloads": 389,
+      "downloads": 523,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -933,37 +933,37 @@
           "pt": "Baixar heroes_lore_2.exe",
           "en": "Download heroes_lore_2.exe"
         },
-        "url": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/releases/download/v0.2.18/heroes_lore_2.exe"
+        "url": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/releases/download/v0.2.19/heroes_lore_2.exe"
       },
       "assets": [
         {
           "name": "heroes_lore_2.exe",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/releases/download/v0.2.18/heroes_lore_2.exe"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/releases/download/v0.2.19/heroes_lore_2.exe"
         },
         {
           "name": "heroes_lore_2.nro",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/releases/download/v0.2.18/heroes_lore_2.nro"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/releases/download/v0.2.19/heroes_lore_2.nro"
         },
         {
           "name": "heroes_lore_2_android_arm64.apk",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/releases/download/v0.2.18/heroes_lore_2_android_arm64.apk"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/releases/download/v0.2.19/heroes_lore_2_android_arm64.apk"
         },
         {
           "name": "heroes_lore_2_android_universal.apk",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/releases/download/v0.2.18/heroes_lore_2_android_universal.apk"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/releases/download/v0.2.19/heroes_lore_2_android_universal.apk"
+        },
+        {
+          "name": "heroes_lore_2_ios.ipa",
+          "url": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/releases/download/v0.2.19/heroes_lore_2_ios.ipa"
         },
         {
           "name": "heroes_lore_2_linux_x86_64.AppImage",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/releases/download/v0.2.18/heroes_lore_2_linux_x86_64.AppImage"
-        },
-        {
-          "name": "heroes_lore_2_switch2.nro",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/releases/download/v0.2.18/heroes_lore_2_switch2.nro"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/releases/download/v0.2.19/heroes_lore_2_linux_x86_64.AppImage"
         }
       ],
-      "releaseUrl": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/releases/tag/v0.2.18",
+      "releaseUrl": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/releases/tag/v0.2.19",
       "sourceUrl": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp",
-      "releaseNotes": "**Full Changelog**: https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/compare/v0.2.17...v0.2.18\n\n\n### Nintendo Switch 2\n\nAdicionado **`heroes_lore_2_switch2.nro`**, compilado com ounce-devkit 20261115 para executar com kaiHEN/ounce-hbmenu. Inclui os recursos do jogo no RomFS. A build foi enviada pelo Netloader e aprovada no console. Os arquivos das outras plataformas foram preservados.\n\nSHA-256: `8e47db5f335f04ceed3dc8f680f632ec18afa9c98a3503774613ba08457c8b56`. O arquivo `.sha256` acompanha o NRO.\n\n[Código-fonte exato desta build](https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/archive/8fdacddf573a36a7798db9b2e135056c75d7e9b2.zip) · [Instruções de Switch 2 e builds automáticas](https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/blob/main/docs/SWITCH2.md)."
+      "releaseNotes": "### Novidades da v0.2.19\n\n#### 🍎 macOS (Apple Silicon — arm64)\n- Adicionado **`heroes_lore_2_macos_arm64.zip`** com o bundle autocontido **`HeroesLore2.app`** (SDL2, SDL2_mixer, tradução PT-BR e assets embutidos, sem dependências externas).\n- **Cloud Save (Google Drive):** backup e restauração de saves integrados via `libcurl`.\n- **Auto-Updater nativo:** verifica novas releases no GitHub, baixa o `.zip`, valida o bundle, substitui o `.app` automaticamente e reinicia o jogo.\n- Saves armazenados em `~/Library/Application Support/DavidKalilBraga/HeroesLore2`.\n\n#### 📱 iOS (iPhone / iPad — arm64)\n- Adicionado **`heroes_lore_2_ios.ipa`** pronto para sideload via AltStore, SideStore, Sideloadly ou Xcode (iOS 15+).\n- Controles virtuais touchscreen e suporte completo a telas Retina (incluindo menus de Nuvem, Cheats e Atualizações).\n- **Cloud Save (Google Drive):** backup e restauração nativos u…"
     },
     {
       "id": "heroes-lore-3",
@@ -986,7 +986,7 @@
       "version": "v1.0.9",
       "updatedAt": "2026-12-13",
       "stars": 4,
-      "downloads": 212,
+      "downloads": 213,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1061,10 +1061,10 @@
         "Switch 2"
       ],
       "image": "assets/projects/heroes-lore-zero.png",
-      "version": "v1.0.18",
-      "updatedAt": "2026-11-15",
+      "version": "v1.0.19",
+      "updatedAt": "2026-12-17",
       "stars": 11,
-      "downloads": 715,
+      "downloads": 760,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1089,37 +1089,37 @@
           "pt": "Baixar heroes_lore_zero.exe",
           "en": "Download heroes_lore_zero.exe"
         },
-        "url": "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp/releases/download/v1.0.18/heroes_lore_zero.exe"
+        "url": "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp/releases/download/v1.0.19/heroes_lore_zero.exe"
       },
       "assets": [
         {
           "name": "heroes_lore_zero.exe",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp/releases/download/v1.0.18/heroes_lore_zero.exe"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp/releases/download/v1.0.19/heroes_lore_zero.exe"
         },
         {
           "name": "heroes_lore_zero.nro",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp/releases/download/v1.0.18/heroes_lore_zero.nro"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp/releases/download/v1.0.19/heroes_lore_zero.nro"
         },
         {
           "name": "heroes_lore_zero_android_arm64.apk",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp/releases/download/v1.0.18/heroes_lore_zero_android_arm64.apk"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp/releases/download/v1.0.19/heroes_lore_zero_android_arm64.apk"
         },
         {
           "name": "heroes_lore_zero_android_universal.apk",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp/releases/download/v1.0.18/heroes_lore_zero_android_universal.apk"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp/releases/download/v1.0.19/heroes_lore_zero_android_universal.apk"
+        },
+        {
+          "name": "heroes_lore_zero_ios.ipa",
+          "url": "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp/releases/download/v1.0.19/heroes_lore_zero_ios.ipa"
         },
         {
           "name": "heroes_lore_zero_linux_x86_64.AppImage",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp/releases/download/v1.0.18/heroes_lore_zero_linux_x86_64.AppImage"
-        },
-        {
-          "name": "heroes_lore_zero_switch2.nro",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp/releases/download/v1.0.18/heroes_lore_zero_switch2.nro"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp/releases/download/v1.0.19/heroes_lore_zero_linux_x86_64.AppImage"
         }
       ],
-      "releaseUrl": "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp/releases/tag/v1.0.18",
+      "releaseUrl": "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp/releases/tag/v1.0.19",
       "sourceUrl": "https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp",
-      "releaseNotes": "**Full Changelog**: https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp/compare/v1.0.17...v1.0.18\n\n\n### Nintendo Switch 2\n\nAdicionado **`heroes_lore_zero_switch2.nro`**, compilado com ounce-devkit 20261115 para executar com kaiHEN/ounce-hbmenu. Inclui os recursos do jogo no RomFS. A build foi enviada pelo Netloader e aprovada no console. Os arquivos das outras plataformas foram preservados.\n\nSHA-256: `40a327fcfcc31a91df35f4180ea7dc181faac15e51e2f7fa59a35f5ff2177b5f`. O arquivo `.sha256` acompanha o NRO.\n\n[Código-fonte exato desta build](https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp/archive/85213ea50bebe5c7658aa069f633d0a0601c1469.zip) · [Instruções de Switch 2 e builds automáticas](https://github.com/davidkalil10/Heroes-Lore-Zero-Recomp/blob/main/docs/SWITCH2.md)."
+      "releaseNotes": "### Novidades da v1.0.19\n\n#### 🍎 macOS (Apple Silicon — arm64)\n- Adicionado **`heroes_lore_zero_macos_arm64.zip`** com o bundle autocontido **`HeroesLoreZero.app`** (SDL2, SDL2_mixer, tradução PT-BR e assets embutidos, sem dependências externas).\n- **Cloud Save (Google Drive):** backup e restauração de saves integrados via `libcurl`.\n- **Auto-Updater nativo:** verifica novas releases no GitHub, baixa o `.zip`, valida o bundle, substitui o `.app` automaticamente e reinicia o jogo.\n- Saves armazenados em `~/Library/Application Support/DavidKalilBraga/HeroesLoreZero`.\n\n#### 📱 iOS (iPhone / iPad — arm64)\n- Adicionado **`heroes_lore_zero_ios.ipa`** pronto para sideload via AltStore, SideStore, Sideloadly ou Xcode (iOS 15+).\n- Controles virtuais touchscreen e suporte completo a telas Retina (incluindo menus de Nuvem e Atualizações).\n- **Cloud Save (Google Drive):** backup e restauração nativ…"
     },
     {
       "id": "heroes-lore-5",
@@ -1140,7 +1140,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 7,
-      "downloads": 260,
+      "downloads": 263,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
