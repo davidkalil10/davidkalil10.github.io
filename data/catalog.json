@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:28:36.547Z",
+  "generatedAt": "2026-12-17T19:52:57.686Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -147,8 +147,8 @@
       "image": "assets/projects/n-launcher.jpg",
       "version": "beta-latest",
       "updatedAt": "2026-12-10",
-      "stars": 88,
-      "downloads": 12395,
+      "stars": 89,
+      "downloads": 12436,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -204,7 +204,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 32,
-      "downloads": 1376,
+      "downloads": 1383,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -256,7 +256,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 335,
+      "downloads": 336,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -417,8 +417,8 @@
       "image": "assets/projects/super-moonlight-nx2.jpg",
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
-      "stars": 23,
-      "downloads": 366,
+      "stars": 24,
+      "downloads": 370,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -656,7 +656,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 203,
+      "downloads": 204,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -830,7 +830,7 @@
       "version": "v1.2.9",
       "updatedAt": "2026-12-17",
       "stars": 10,
-      "downloads": 838,
+      "downloads": 855,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -908,7 +908,7 @@
       "version": "v0.2.19",
       "updatedAt": "2026-12-17",
       "stars": 8,
-      "downloads": 523,
+      "downloads": 530,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -986,7 +986,7 @@
       "version": "v1.0.9",
       "updatedAt": "2026-12-13",
       "stars": 4,
-      "downloads": 213,
+      "downloads": 219,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1064,7 +1064,7 @@
       "version": "v1.0.19",
       "updatedAt": "2026-12-17",
       "stars": 11,
-      "downloads": 760,
+      "downloads": 778,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1140,7 +1140,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 7,
-      "downloads": 263,
+      "downloads": 268,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
