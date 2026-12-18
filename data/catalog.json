@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:20:29.994Z",
+  "generatedAt": "2026-12-18T08:33:50.589Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -148,7 +148,7 @@
       "version": "beta-latest",
       "updatedAt": "2026-12-10",
       "stars": 89,
-      "downloads": 12509,
+      "downloads": 12552,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -204,7 +204,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 32,
-      "downloads": 1391,
+      "downloads": 1395,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -256,7 +256,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 338,
+      "downloads": 339,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -540,7 +540,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 154,
+      "downloads": 155,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -598,7 +598,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 207,
+      "downloads": 208,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -656,7 +656,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 207,
+      "downloads": 208,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -830,7 +830,7 @@
       "version": "v1.2.9",
       "updatedAt": "2026-12-17",
       "stars": 10,
-      "downloads": 879,
+      "downloads": 884,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -908,7 +908,7 @@
       "version": "v0.2.19",
       "updatedAt": "2026-12-17",
       "stars": 8,
-      "downloads": 540,
+      "downloads": 542,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -983,10 +983,10 @@
         "Switch 2"
       ],
       "image": "assets/projects/heroes-lore-3.png",
-      "version": "v1.0.9",
-      "updatedAt": "2026-12-13",
+      "version": "v1.0.10",
+      "updatedAt": "2026-12-18",
       "stars": 4,
-      "downloads": 221,
+      "downloads": 233,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1011,37 +1011,37 @@
           "pt": "Baixar HeroesLore3.exe",
           "en": "Download HeroesLore3.exe"
         },
-        "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.9/HeroesLore3.exe"
+        "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.10/HeroesLore3.exe"
       },
       "assets": [
         {
           "name": "HeroesLore3.exe",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.9/HeroesLore3.exe"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.10/HeroesLore3.exe"
         },
         {
           "name": "heroes_lore_3.nro",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.9/heroes_lore_3.nro"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.10/heroes_lore_3.nro"
         },
         {
           "name": "heroes_lore_3_android_arm64.apk",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.9/heroes_lore_3_android_arm64.apk"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.10/heroes_lore_3_android_arm64.apk"
         },
         {
           "name": "heroes_lore_3_android_universal.apk",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.9/heroes_lore_3_android_universal.apk"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.10/heroes_lore_3_android_universal.apk"
+        },
+        {
+          "name": "heroes_lore_3_ios.ipa",
+          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.10/heroes_lore_3_ios.ipa"
         },
         {
           "name": "heroes_lore_3_linux_x86_64.AppImage",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.9/heroes_lore_3_linux_x86_64.AppImage"
-        },
-        {
-          "name": "heroes_lore_3_macos_arm64.zip",
-          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.9/heroes_lore_3_macos_arm64.zip"
+          "url": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/download/v1.0.10/heroes_lore_3_linux_x86_64.AppImage"
         }
       ],
-      "releaseUrl": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/tag/v1.0.9",
+      "releaseUrl": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia/releases/tag/v1.0.10",
       "sourceUrl": "https://github.com/davidkalil10/Heroes-Lore-3-Stigmata-of-Gaia",
-      "releaseNotes": "## Heroes Lore 3: Stigmata of Gaia Recomp `v1.0.8`\n\n### What's New in `v1.0.8` (`Android versionCode 9`)\n- **Version Bump for Switch OTA Verification Release**:\n  - Clean multiplatform verification release (`v1.0.8`, `Android versionCode 9`) following `v1.0.7`, enabling live end-to-end auto-update & `envSetNextLoad` relaunch testing directly from the Nintendo Switch `v1.0.7` homebrew build (as well as Windows, Linux, and Android).\n\n## Heroes Lore 3: Stigmata of Gaia Recomp `v1.0.7`\n\n### What's New in `v1.0.7` (`Android versionCode 8`)\n- **Nintendo Switch Automatic In-App Update & Relaunch (`.nro` + `envSetNextLoad`)**:\n  - Replaced the manual staging fallback on Nintendo Switch with `install_portable_nro_update`: streams the downloaded `.nro` via `stdio` (`fread`/`fwrite`), validates the `NRO0` header magic, size, and SHA-256 before touching the active executable, flushes saves/configs a…"
+      "releaseNotes": "## Heroes Lore 3: Stigmata of Gaia Recomp `v1.0.10`\n\n### Novidades da `v1.0.10` (`Android versionCode 11`)\n- **Novo porte nativo para iOS (`arm64` — `heroes_lore_3_ios.ipa`)**:\n  - Execução 100% compatível com dispositivos iOS sem jailbreak (via **Unicorn-TCI + ArmFastCpu**, sem JIT).\n  - Renderização OpenGL ES 2.0 com suporte a **Retina HighDPI** (`SDL_GL_GetDrawableSize`), modo paisagem em tela cheia e suporte nativo a toque.\n  - Suporte completo a `UIScene` (`HLSceneDelegate` + swizzle de `UIWindow`) para compatibilidade com iOS 27+.\n  - Cliente HTTP nativo via `NSURLSession` para **Cloud Save (Google Drive)** e verificação de atualizações no GitHub Releases (abre a página de releases no Safari).\n  - Ícones do app (`AppIcon60x60@2x/3x` e `AppIcon76x76@2x`) e saves persistentes no sandbox do aplicativo.\n- **macOS Apple Silicon (`arm64` — `heroes_lore_3_macos_arm64.zip`)**:\n  - Pacote `…"
     },
     {
       "id": "heroes-lore-zero",
@@ -1064,7 +1064,7 @@
       "version": "v1.0.19",
       "updatedAt": "2026-12-17",
       "stars": 11,
-      "downloads": 807,
+      "downloads": 815,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
