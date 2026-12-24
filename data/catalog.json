@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:28:22.708Z",
+  "generatedAt": "2026-12-24T20:47:05.691Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -148,7 +148,7 @@
       "version": "beta-latest",
       "updatedAt": "2026-12-10",
       "stars": 95,
-      "downloads": 14398,
+      "downloads": 14466,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -204,7 +204,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 32,
-      "downloads": 1550,
+      "downloads": 1556,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -256,7 +256,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 400,
+      "downloads": 402,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -308,7 +308,7 @@
       "version": "v1.4.1",
       "updatedAt": "2026-11-19",
       "stars": 10,
-      "downloads": 206,
+      "downloads": 207,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -540,7 +540,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 196,
+      "downloads": 197,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -598,7 +598,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 252,
+      "downloads": 255,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -656,7 +656,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 259,
+      "downloads": 262,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -714,7 +714,7 @@
       "version": "v1.0.31pre1-switch2",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 195,
+      "downloads": 196,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -830,7 +830,7 @@
       "version": "v1.2.9",
       "updatedAt": "2026-12-17",
       "stars": 11,
-      "downloads": 1004,
+      "downloads": 1007,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -908,7 +908,7 @@
       "version": "v0.2.19",
       "updatedAt": "2026-12-17",
       "stars": 9,
-      "downloads": 618,
+      "downloads": 621,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -986,7 +986,7 @@
       "version": "v1.0.10",
       "updatedAt": "2026-12-18",
       "stars": 5,
-      "downloads": 296,
+      "downloads": 299,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1064,7 +1064,7 @@
       "version": "v1.0.19",
       "updatedAt": "2026-12-17",
       "stars": 12,
-      "downloads": 920,
+      "downloads": 923,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1140,7 +1140,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 8,
-      "downloads": 312,
+      "downloads": 315,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
