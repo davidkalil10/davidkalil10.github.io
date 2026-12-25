@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:57:10.779Z",
+  "generatedAt": "2026-12-25T07:18:39.784Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -145,10 +145,10 @@
         "Switch 2"
       ],
       "image": "assets/projects/n-launcher.jpg",
-      "version": "beta-latest",
+      "version": "v0.0.48",
       "updatedAt": "2026-12-25",
       "stars": 95,
-      "downloads": 14011,
+      "downloads": 14093,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -170,24 +170,28 @@
       "primaryAction": {
         "type": "download",
         "label": {
-          "pt": "Baixar n-launcher.nro",
-          "en": "Download n-launcher.nro"
+          "pt": "Baixar N-Launcher-v0.0.48-Switch2.zip",
+          "en": "Download N-Launcher-v0.0.48-Switch2.zip"
         },
-        "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/n-launcher.nro"
+        "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.48/N-Launcher-v0.0.48-Switch2.zip"
       },
       "assets": [
         {
+          "name": "N-Launcher-v0.0.48-Switch2.zip",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.48/N-Launcher-v0.0.48-Switch2.zip"
+        },
+        {
           "name": "n-launcher.nro",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/n-launcher.nro"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.48/n-launcher.nro"
         },
         {
           "name": "update.ini",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/update.ini"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.48/update.ini"
         }
       ],
-      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/beta-latest",
+      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.48",
       "sourceUrl": "https://github.com/davidkalil10/n-launcher",
-      "releaseNotes": "Rolling test build from `codex/switch1-support` (`ff3d15c`, run #51694571739). Opt-in via L -> App settings -> Update channel: Test (Beta). Does not affect Stable users."
+      "releaseNotes": "N Launcher 0.0.48 merges **PR #55 by `@6am0gus7`** — fixing multi-program **Nintendo Switch 2 Edition** `.nup` layer ordering and unlocking **Xenoblade Chronicles: Definitive Edition (Nintendo Switch 2 Edition)** (**33 Switch 2** and **21 Switch 1** = **54 confirmed working titles**):\n\n- **Multi-program Switch 2 Edition NUP layer ordering (`tools/runtime_patches.py`, `tools/prepare_flow.py`, `src/archive.hpp`, `src/gui_switch.cpp`, PR #55 by `@6am0gus7`):**\n  - Multi-program Switch 2 Edition `.nup` containers carry both a Switch 1 compatibility program (`01...` / `04...000`, Program 0) and a native Switch 2 Edition program (`04...001`, Program 1) at `kind == 0, version == 0`.\n  - Previously, `game.c` only sorted `layers[]` by `(kind, version)`, leaving Program 0 above Program 1 and booting the Switch 1 `nvdrv` binary instead of the native Switch 2 modules.\n  - All layers, metadata, ExeFS…"
     },
     {
       "id": "eden-nx2",
@@ -204,7 +208,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 32,
-      "downloads": 1560,
+      "downloads": 1564,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -256,7 +260,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 405,
+      "downloads": 407,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -308,7 +312,7 @@
       "version": "v1.4.1",
       "updatedAt": "2026-11-19",
       "stars": 10,
-      "downloads": 209,
+      "downloads": 210,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -418,7 +422,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 25,
-      "downloads": 445,
+      "downloads": 464,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -540,7 +544,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 197,
+      "downloads": 198,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -598,7 +602,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 257,
+      "downloads": 258,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -656,7 +660,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 262,
+      "downloads": 264,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -714,7 +718,7 @@
       "version": "v1.0.31pre1-switch2",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 196,
+      "downloads": 197,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -830,7 +834,7 @@
       "version": "v1.2.9",
       "updatedAt": "2026-12-17",
       "stars": 11,
-      "downloads": 1015,
+      "downloads": 1029,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -908,7 +912,7 @@
       "version": "v0.2.19",
       "updatedAt": "2026-12-17",
       "stars": 9,
-      "downloads": 624,
+      "downloads": 625,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -986,7 +990,7 @@
       "version": "v1.0.10",
       "updatedAt": "2026-12-18",
       "stars": 5,
-      "downloads": 302,
+      "downloads": 314,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1064,7 +1068,7 @@
       "version": "v1.0.19",
       "updatedAt": "2026-12-17",
       "stars": 12,
-      "downloads": 928,
+      "downloads": 940,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1140,7 +1144,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 8,
-      "downloads": 320,
+      "downloads": 321,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
