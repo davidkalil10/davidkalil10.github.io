@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:47:05.691Z",
+  "generatedAt": "2026-12-25T00:57:10.779Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -146,9 +146,9 @@
       ],
       "image": "assets/projects/n-launcher.jpg",
       "version": "beta-latest",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-25",
       "stars": 95,
-      "downloads": 14466,
+      "downloads": 14011,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -187,7 +187,7 @@
       ],
       "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/beta-latest",
       "sourceUrl": "https://github.com/davidkalil10/n-launcher",
-      "releaseNotes": "Rolling test build from `codex/switch1-support` (`2acc4cb`, run #48551668497). Opt-in via L -> App settings -> Update channel: Test (Beta). Does not affect Stable users."
+      "releaseNotes": "Rolling test build from `codex/switch1-support` (`ff3d15c`, run #51694571739). Opt-in via L -> App settings -> Update channel: Test (Beta). Does not affect Stable users."
     },
     {
       "id": "eden-nx2",
@@ -204,7 +204,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 32,
-      "downloads": 1556,
+      "downloads": 1560,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -256,7 +256,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 402,
+      "downloads": 405,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -308,7 +308,7 @@
       "version": "v1.4.1",
       "updatedAt": "2026-11-19",
       "stars": 10,
-      "downloads": 207,
+      "downloads": 209,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -362,7 +362,7 @@
       "version": "v1.4.0-switch2",
       "updatedAt": "2026-11-18",
       "stars": 1,
-      "downloads": 38,
+      "downloads": 40,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -418,7 +418,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 25,
-      "downloads": 436,
+      "downloads": 445,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -478,7 +478,7 @@
       "version": "v2.0.1-port.13-switch2",
       "updatedAt": "2026-11-18",
       "stars": 0,
-      "downloads": 18,
+      "downloads": 19,
       "badge": {
         "pt": "Port Nativo",
         "en": "Native Port"
@@ -598,7 +598,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 255,
+      "downloads": 257,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -830,7 +830,7 @@
       "version": "v1.2.9",
       "updatedAt": "2026-12-17",
       "stars": 11,
-      "downloads": 1007,
+      "downloads": 1015,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -908,7 +908,7 @@
       "version": "v0.2.19",
       "updatedAt": "2026-12-17",
       "stars": 9,
-      "downloads": 621,
+      "downloads": 624,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -986,7 +986,7 @@
       "version": "v1.0.10",
       "updatedAt": "2026-12-18",
       "stars": 5,
-      "downloads": 299,
+      "downloads": 302,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1064,7 +1064,7 @@
       "version": "v1.0.19",
       "updatedAt": "2026-12-17",
       "stars": 12,
-      "downloads": 923,
+      "downloads": 928,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1140,7 +1140,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 8,
-      "downloads": 315,
+      "downloads": 320,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
