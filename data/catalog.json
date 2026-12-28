@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:49:24.067Z",
+  "generatedAt": "2026-12-28T10:33:42.094Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -88,7 +88,7 @@
       "version": "v0.1.1",
       "updatedAt": "2026-12-10",
       "stars": 5,
-      "downloads": 25,
+      "downloads": 26,
       "badge": {
         "pt": "Port PS4",
         "en": "PS4 Port"
@@ -145,10 +145,10 @@
         "Switch 2"
       ],
       "image": "assets/projects/n-launcher.jpg",
-      "version": "v0.0.52",
-      "updatedAt": "2026-12-26",
-      "stars": 97,
-      "downloads": 15501,
+      "version": "beta-latest",
+      "updatedAt": "2026-12-28",
+      "stars": 98,
+      "downloads": 15518,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -170,28 +170,24 @@
       "primaryAction": {
         "type": "download",
         "label": {
-          "pt": "Baixar N-Launcher-v0.0.52-Switch2.zip",
-          "en": "Download N-Launcher-v0.0.52-Switch2.zip"
+          "pt": "Baixar n-launcher.nro",
+          "en": "Download n-launcher.nro"
         },
-        "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.52/N-Launcher-v0.0.52-Switch2.zip"
+        "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/n-launcher.nro"
       },
       "assets": [
         {
-          "name": "N-Launcher-v0.0.52-Switch2.zip",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.52/N-Launcher-v0.0.52-Switch2.zip"
-        },
-        {
           "name": "n-launcher.nro",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.52/n-launcher.nro"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/n-launcher.nro"
         },
         {
           "name": "update.ini",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.52/update.ini"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/update.ini"
         }
       ],
-      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.52",
+      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/beta-latest",
       "sourceUrl": "https://github.com/davidkalil10/n-launcher",
-      "releaseNotes": "N Launcher 0.0.52. NUP completo/splitado; perfis de memória; atualizador no console. Cache e saves preservados."
+      "releaseNotes": "Rolling test build from `codex/switch1-support` (`52aabf1`, run #52235106135). Opt-in via L -> App settings -> Update channel: Test (Beta). Does not affect Stable users."
     },
     {
       "id": "eden-nx2",
@@ -208,7 +204,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 35,
-      "downloads": 1639,
+      "downloads": 1648,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -260,7 +256,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 437,
+      "downloads": 439,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -422,7 +418,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 25,
-      "downloads": 478,
+      "downloads": 479,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -544,7 +540,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 211,
+      "downloads": 214,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -602,7 +598,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 282,
+      "downloads": 284,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -660,7 +656,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 293,
+      "downloads": 295,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -718,7 +714,7 @@
       "version": "v1.0.31pre1-switch2",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 202,
+      "downloads": 203,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -834,7 +830,7 @@
       "version": "v1.2.9",
       "updatedAt": "2026-12-17",
       "stars": 11,
-      "downloads": 1089,
+      "downloads": 1094,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -912,7 +908,7 @@
       "version": "v0.2.19",
       "updatedAt": "2026-12-17",
       "stars": 9,
-      "downloads": 651,
+      "downloads": 654,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -990,7 +986,7 @@
       "version": "v1.0.10",
       "updatedAt": "2026-12-18",
       "stars": 5,
-      "downloads": 328,
+      "downloads": 330,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1068,7 +1064,7 @@
       "version": "v1.0.19",
       "updatedAt": "2026-12-17",
       "stars": 12,
-      "downloads": 995,
+      "downloads": 998,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1144,7 +1140,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 8,
-      "downloads": 334,
+      "downloads": 335,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
