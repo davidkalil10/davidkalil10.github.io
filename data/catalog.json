@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T10:33:42.094Z",
+  "generatedAt": "2026-12-28T21:08:07.721Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -148,7 +148,7 @@
       "version": "beta-latest",
       "updatedAt": "2026-12-28",
       "stars": 98,
-      "downloads": 15518,
+      "downloads": 15698,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -187,7 +187,7 @@
       ],
       "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/beta-latest",
       "sourceUrl": "https://github.com/davidkalil10/n-launcher",
-      "releaseNotes": "Rolling test build from `codex/switch1-support` (`52aabf1`, run #52235106135). Opt-in via L -> App settings -> Update channel: Test (Beta). Does not affect Stable users."
+      "releaseNotes": "Rolling test build from `codex/switch1-support` (`788c431`, run #52300674567). Opt-in via L -> App settings -> Update channel: Test (Beta). Does not affect Stable users."
     },
     {
       "id": "eden-nx2",
@@ -204,7 +204,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 35,
-      "downloads": 1648,
+      "downloads": 1656,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -256,7 +256,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 439,
+      "downloads": 440,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -308,7 +308,7 @@
       "version": "v1.4.1",
       "updatedAt": "2026-11-19",
       "stars": 10,
-      "downloads": 211,
+      "downloads": 215,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -598,7 +598,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 284,
+      "downloads": 285,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -655,8 +655,8 @@
       "image": "assets/projects/switch2now.png",
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
-      "stars": 6,
-      "downloads": 295,
+      "stars": 7,
+      "downloads": 297,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -714,7 +714,7 @@
       "version": "v1.0.31pre1-switch2",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 203,
+      "downloads": 204,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -830,7 +830,7 @@
       "version": "v1.2.9",
       "updatedAt": "2026-12-17",
       "stars": 11,
-      "downloads": 1094,
+      "downloads": 1101,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -908,7 +908,7 @@
       "version": "v0.2.19",
       "updatedAt": "2026-12-17",
       "stars": 9,
-      "downloads": 654,
+      "downloads": 663,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -986,7 +986,7 @@
       "version": "v1.0.10",
       "updatedAt": "2026-12-18",
       "stars": 5,
-      "downloads": 330,
+      "downloads": 337,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1064,7 +1064,7 @@
       "version": "v1.0.19",
       "updatedAt": "2026-12-17",
       "stars": 12,
-      "downloads": 998,
+      "downloads": 1009,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1140,7 +1140,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 8,
-      "downloads": 335,
+      "downloads": 338,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
