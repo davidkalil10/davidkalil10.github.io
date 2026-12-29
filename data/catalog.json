@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:38:14.536Z",
+  "generatedAt": "2026-12-29T19:06:51.853Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -148,7 +148,7 @@
       "version": "beta-latest",
       "updatedAt": "2026-12-28",
       "stars": 98,
-      "downloads": 16094,
+      "downloads": 16234,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -204,7 +204,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 35,
-      "downloads": 1683,
+      "downloads": 1688,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -256,7 +256,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 452,
+      "downloads": 454,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -418,7 +418,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 26,
-      "downloads": 486,
+      "downloads": 488,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -540,7 +540,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 216,
+      "downloads": 217,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -598,7 +598,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 287,
+      "downloads": 288,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -656,7 +656,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 7,
-      "downloads": 302,
+      "downloads": 303,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -714,7 +714,7 @@
       "version": "v1.0.31pre1-switch2",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 207,
+      "downloads": 208,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -829,8 +829,8 @@
       "image": "assets/projects/heroes-lore-1.jpg",
       "version": "v1.2.9",
       "updatedAt": "2026-12-17",
-      "stars": 11,
-      "downloads": 1108,
+      "stars": 12,
+      "downloads": 1114,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -986,7 +986,7 @@
       "version": "v1.0.10",
       "updatedAt": "2026-12-18",
       "stars": 5,
-      "downloads": 341,
+      "downloads": 342,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1064,7 +1064,7 @@
       "version": "v1.0.19",
       "updatedAt": "2026-12-17",
       "stars": 12,
-      "downloads": 1018,
+      "downloads": 1020,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
