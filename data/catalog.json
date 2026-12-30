@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T00:31:25.877Z",
+  "generatedAt": "2026-12-30T07:15:11.860Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -86,9 +86,9 @@
       ],
       "image": "assets/projects/sons-of-sparta-nx2.jpg",
       "version": "v0.1.1",
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-30",
       "stars": 5,
-      "downloads": 29,
+      "downloads": 25,
       "badge": {
         "pt": "Port PS4",
         "en": "PS4 Port"
@@ -145,10 +145,10 @@
         "Switch 2"
       ],
       "image": "assets/projects/n-launcher.jpg",
-      "version": "beta-latest",
-      "updatedAt": "2026-12-28",
-      "stars": 98,
-      "downloads": 16302,
+      "version": "v0.0.53",
+      "updatedAt": "2026-12-30",
+      "stars": 101,
+      "downloads": 16403,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -170,24 +170,28 @@
       "primaryAction": {
         "type": "download",
         "label": {
-          "pt": "Baixar n-launcher.nro",
-          "en": "Download n-launcher.nro"
+          "pt": "Baixar N-Launcher-v0.0.53-Switch2.zip",
+          "en": "Download N-Launcher-v0.0.53-Switch2.zip"
         },
-        "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/n-launcher.nro"
+        "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.53/N-Launcher-v0.0.53-Switch2.zip"
       },
       "assets": [
         {
+          "name": "N-Launcher-v0.0.53-Switch2.zip",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.53/N-Launcher-v0.0.53-Switch2.zip"
+        },
+        {
           "name": "n-launcher.nro",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/n-launcher.nro"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.53/n-launcher.nro"
         },
         {
           "name": "update.ini",
-          "url": "https://github.com/davidkalil10/n-launcher/releases/download/beta-latest/update.ini"
+          "url": "https://github.com/davidkalil10/n-launcher/releases/download/v0.0.53/update.ini"
         }
       ],
-      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/beta-latest",
+      "releaseUrl": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.53",
       "sourceUrl": "https://github.com/davidkalil10/n-launcher",
-      "releaseNotes": "Rolling test build from `codex/switch1-support` (`788c431`, run #52300674567). Opt-in via L -> App settings -> Update channel: Test (Beta). Does not affect Stable users."
+      "releaseNotes": "## N Launcher v0.0.53 — Game Language Override for Switch 1 (Direct Boot & LayeredFS) + Trailing-TOC NUP Support\n\n### What's New\n- **Game language override now works on Switch 1 & Switch 2 (Fixes #59):**\n  - The **`L → App settings → Game language (SW1 & SW2)`** setting now applies across **all launch modes and formats** (single-file and split `00`/`01`…):\n    - **Switch 2 (`.nup`):** continues working via `n-launcher-game.nro`.\n    - **Switch 1 Direct 64-bit Boot (`.nsp`/`.xci`):** `n-launcher-sw1.nro` now reads `game_language` from `menu.cfg` (while still honoring per-game `language=` overrides in `game.cfg`).\n    - **Switch 1 LayeredFS (`.nsp`/`.xci`/`.nsz`/`.nup`):** added a configurable `NX2STANDIN-LNG1` block to our embedded `standin.nso` that safely overrides `IApplicationFunctions::GetDesiredLanguage` (cmd `21`) and `ISettingsServer::GetLanguageCode` (cmd `0`) only when the syste…"
     },
     {
       "id": "eden-nx2",
@@ -204,7 +208,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 35,
-      "downloads": 1691,
+      "downloads": 1696,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -256,7 +260,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 455,
+      "downloads": 464,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -418,7 +422,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 26,
-      "downloads": 493,
+      "downloads": 501,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -540,7 +544,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 218,
+      "downloads": 220,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -598,7 +602,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 289,
+      "downloads": 291,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -656,7 +660,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 7,
-      "downloads": 307,
+      "downloads": 314,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -714,7 +718,7 @@
       "version": "v1.0.31pre1-switch2",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 211,
+      "downloads": 215,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -770,7 +774,7 @@
       ],
       "image": "assets/projects/ns2toolkit.svg",
       "version": "v0.1.11",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-12-30",
       "stars": 6,
       "downloads": 110,
       "badge": {
@@ -830,7 +834,7 @@
       "version": "v1.2.9",
       "updatedAt": "2026-12-17",
       "stars": 12,
-      "downloads": 1119,
+      "downloads": 1121,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -908,7 +912,7 @@
       "version": "v0.2.19",
       "updatedAt": "2026-12-17",
       "stars": 9,
-      "downloads": 672,
+      "downloads": 675,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -986,7 +990,7 @@
       "version": "v1.0.10",
       "updatedAt": "2026-12-18",
       "stars": 5,
-      "downloads": 345,
+      "downloads": 347,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1064,7 +1068,7 @@
       "version": "v1.0.19",
       "updatedAt": "2026-12-17",
       "stars": 12,
-      "downloads": 1026,
+      "downloads": 1028,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1140,7 +1144,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 8,
-      "downloads": 367,
+      "downloads": 369,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
