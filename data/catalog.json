@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:47:37.648Z",
+  "generatedAt": "2026-12-31T22:24:23.452Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -85,10 +85,10 @@
         "Switch 2"
       ],
       "image": "assets/projects/sons-of-sparta-nx2.jpg",
-      "version": "v0.1.1",
+      "version": "v0.2.0",
       "updatedAt": "2026-12-31",
       "stars": 5,
-      "downloads": 27,
+      "downloads": 32,
       "badge": {
         "pt": "Port PS4",
         "en": "PS4 Port"
@@ -113,25 +113,25 @@
           "pt": "Baixar sons-of-sparta-nx2.nro",
           "en": "Download sons-of-sparta-nx2.nro"
         },
-        "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.1.1/sons-of-sparta-nx2.nro"
+        "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.2.0/sons-of-sparta-nx2.nro"
       },
       "assets": [
         {
           "name": "sons-of-sparta-nx2.nro",
-          "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.1.1/sons-of-sparta-nx2.nro"
+          "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.2.0/sons-of-sparta-nx2.nro"
         },
         {
           "name": "symbols.txt",
-          "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.1.1/symbols.txt"
+          "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.2.0/symbols.txt"
         },
         {
           "name": "version.txt",
-          "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.1.1/version.txt"
+          "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/download/v0.2.0/version.txt"
         }
       ],
-      "releaseUrl": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/tag/v0.1.1",
+      "releaseUrl": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/tag/v0.2.0",
       "sourceUrl": "https://github.com/davidkalil10/Sons_of_Sparta_NX2",
-      "releaseNotes": "## ⚔️ Sons of Sparta NX2 `v0.1.1` — Touchpad Menu Fix & Switch 2 Touchscreen Support\n\nFollow-up release to `v0.1.0` fixing the in-game crash when opening the PS4 Touchpad menu (`-`) and adding direct **Switch 2 Touchscreen → DualShock 4 Touchpad** emulation!\n\n> **Disclaimer:** This release contains **no copyrighted game files, firmware files, encryption keys, or recompiled game code**. You must supply your own legally dumped, decrypted PS4 copy of *God of War: Sons of Sparta* (`CUSA57767`).\n\n---\n\n### ✨ What's New in `v0.1.1`\n- **Fixed crash when pressing `-` (Touchpad menu / map) in-game:**\n  - Opening the touchpad menu compiled a Unity fragment shader permutation with compressed export (`EXP COMPR=1`) while `SPI_SHADER_COL_FORMAT` was set to `R_32` (`1`), triggering an `UNREACHABLE_MSG` abort in `shader_recompiler/frontend/translate/export.cpp`.\n  - `NumberFormatCompressed()`, `MaskFrom…"
+      "releaseNotes": "## ⚔️ Sons of Sparta NX2 `v0.2.0` — AOT `game.nro` Support, Memory/PM4 Stability Fixes & Live LSFG-VK 2× Toggle\n\nMajor update bringing **optional standalone AOT recompilation (`game.nro`)**, **JIT vector optimizations**, **4.5 GiB PS4 Direct Memory**, the **post-cutscene PM4 ring-leak fix**, and an **experimental live `Frame Gen (LSFG 2x)` toggle** right in the `+` and `-` in-game overlay menu!\n\n> **Disclaimer:** This release contains **no copyrighted game files, firmware files, encryption keys, or recompiled game code**. You must supply your own legally dumped, decrypted PS4 copy of *God of War: Sons of Sparta* (`CUSA57767`).\n\n---\n\n### ✨ What's New in `v0.2.0`\n\n#### 1. Standalone AOT `game.nro` Loader + JIT Speedups (Up to **45–50 FPS** Docked!)\n- **Two-file AOT architecture (`ldrRoLoadNro`):** `sons-of-sparta-nx2.nro` now automatically loads an optional standalone `sdmc:/switch/sons-of…"
     },
     {
       "id": "n-launcher",
@@ -148,7 +148,7 @@
       "version": "v0.0.53",
       "updatedAt": "2026-12-30",
       "stars": 108,
-      "downloads": 17539,
+      "downloads": 17640,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -208,7 +208,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 35,
-      "downloads": 1733,
+      "downloads": 1742,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -260,7 +260,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 479,
+      "downloads": 485,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -312,7 +312,7 @@
       "version": "v1.4.1",
       "updatedAt": "2026-11-19",
       "stars": 10,
-      "downloads": 245,
+      "downloads": 249,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -422,7 +422,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 26,
-      "downloads": 524,
+      "downloads": 526,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -544,7 +544,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 228,
+      "downloads": 229,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -602,7 +602,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 326,
+      "downloads": 335,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -660,7 +660,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 7,
-      "downloads": 326,
+      "downloads": 330,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -834,7 +834,7 @@
       "version": "v1.2.9",
       "updatedAt": "2026-12-17",
       "stars": 12,
-      "downloads": 1140,
+      "downloads": 1143,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -912,7 +912,7 @@
       "version": "v0.2.19",
       "updatedAt": "2026-12-17",
       "stars": 9,
-      "downloads": 700,
+      "downloads": 702,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -990,7 +990,7 @@
       "version": "v1.0.10",
       "updatedAt": "2026-12-18",
       "stars": 5,
-      "downloads": 380,
+      "downloads": 382,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1068,7 +1068,7 @@
       "version": "v1.0.19",
       "updatedAt": "2026-12-17",
       "stars": 12,
-      "downloads": 1057,
+      "downloads": 1060,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1144,7 +1144,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 8,
-      "downloads": 390,
+      "downloads": 392,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
