@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:58:06.893Z",
+  "generatedAt": "2027-01-01T10:39:11.874Z",
   "owner": {
     "handle": "davidkalil10",
     "name": "David Kalil Braga",
@@ -86,9 +86,9 @@
       ],
       "image": "assets/projects/sons-of-sparta-nx2.jpg",
       "version": "v0.2.0",
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "stars": 5,
-      "downloads": 32,
+      "downloads": 34,
       "badge": {
         "pt": "Port PS4",
         "en": "PS4 Port"
@@ -148,7 +148,7 @@
       "version": "v0.0.53",
       "updatedAt": "2026-12-30",
       "stars": 108,
-      "downloads": 17715,
+      "downloads": 17817,
       "badge": {
         "pt": "Launcher",
         "en": "Launcher"
@@ -208,7 +208,7 @@
       "version": "v0.1.16",
       "updatedAt": "2026-11-25",
       "stars": 36,
-      "downloads": 1743,
+      "downloads": 1751,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -260,7 +260,7 @@
       "version": "v1.1.9",
       "updatedAt": "2026-11-20",
       "stars": 4,
-      "downloads": 486,
+      "downloads": 487,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -312,7 +312,7 @@
       "version": "v1.4.1",
       "updatedAt": "2026-11-19",
       "stars": 10,
-      "downloads": 255,
+      "downloads": 260,
       "badge": {
         "pt": "Emulador",
         "en": "Emulator"
@@ -422,7 +422,7 @@
       "version": "v1.0.0",
       "updatedAt": "2026-11-18",
       "stars": 26,
-      "downloads": 527,
+      "downloads": 533,
       "badge": {
         "pt": "Streaming",
         "en": "Streaming"
@@ -544,7 +544,7 @@
       "version": "v0.3.2",
       "updatedAt": "2026-11-18",
       "stars": 5,
-      "downloads": 229,
+      "downloads": 230,
       "badge": {
         "pt": "Mídia",
         "en": "Media"
@@ -602,7 +602,7 @@
       "version": "v1.0.8",
       "updatedAt": "2026-11-18",
       "stars": 4,
-      "downloads": 342,
+      "downloads": 349,
       "badge": {
         "pt": "IPTV",
         "en": "IPTV"
@@ -660,7 +660,7 @@
       "version": "v1.3.0",
       "updatedAt": "2026-11-18",
       "stars": 7,
-      "downloads": 330,
+      "downloads": 334,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -718,7 +718,7 @@
       "version": "v1.0.31pre1-switch2",
       "updatedAt": "2026-11-18",
       "stars": 6,
-      "downloads": 219,
+      "downloads": 222,
       "badge": {
         "pt": "Cloud Gaming",
         "en": "Cloud Gaming"
@@ -776,7 +776,7 @@
       "version": "v0.1.11",
       "updatedAt": "2026-12-30",
       "stars": 6,
-      "downloads": 110,
+      "downloads": 112,
       "badge": {
         "pt": "Ferramenta",
         "en": "Tool"
@@ -834,7 +834,7 @@
       "version": "v1.2.9",
       "updatedAt": "2026-12-17",
       "stars": 12,
-      "downloads": 1148,
+      "downloads": 1149,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -912,7 +912,7 @@
       "version": "v0.2.19",
       "updatedAt": "2026-12-17",
       "stars": 9,
-      "downloads": 707,
+      "downloads": 712,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -990,7 +990,7 @@
       "version": "v1.0.10",
       "updatedAt": "2026-12-18",
       "stars": 5,
-      "downloads": 384,
+      "downloads": 385,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1068,7 +1068,7 @@
       "version": "v1.0.19",
       "updatedAt": "2026-12-17",
       "stars": 12,
-      "downloads": 1062,
+      "downloads": 1064,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
@@ -1144,7 +1144,7 @@
       "version": "v1.1.6",
       "updatedAt": "2026-10-21",
       "stars": 8,
-      "downloads": 392,
+      "downloads": 393,
       "badge": {
         "pt": "Recompilação",
         "en": "Recompilation"
